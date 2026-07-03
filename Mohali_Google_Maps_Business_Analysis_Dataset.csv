@@ -1,0 +1,1001 @@
+Business_ID,Business_Name,Category,Rating,Reviews,Address,Area,City,State,Latitude,Longitude,Phone,Website,Opportunity_Score
+1,City Bakery,Bakery,3.7,312,Shop 99,Landran,Mohali,Punjab,30.616165,76.742534,9925945260,No,Low
+2,Green Hotel,Hotel,4.4,934,Shop 205,Kharar,Mohali,Punjab,30.629649,76.65225,9908575544,Yes,Low
+3,Royal Fitness,Gym,3.5,1404,Shop 207,Zirakpur,Mohali,Punjab,30.70214,76.747371,9178785027,No,Low
+4,Elite Cafe,Cafe,4.9,773,Shop 101,Zirakpur,Mohali,Punjab,30.676157,76.753369,9867634341,Yes,Low
+5,Modern PG,PG/Hostel,4.4,391,Shop 249,Phase 10,Mohali,Punjab,30.649943,76.799144,9486040782,No,Medium
+6,Singh Electronics,Electronics Shop,4.0,872,Shop 175,Landran,Mohali,Punjab,30.697458,76.66265,9032621725,Yes,Low
+7,Royal Medical Store,Medical Store,3.7,1180,Shop 277,Airport Road,Mohali,Punjab,30.70106,76.695795,9443865757,Yes,Low
+8,Singh Salon,Salon,4.8,1127,Shop 4,Zirakpur,Mohali,Punjab,30.711087,76.696745,9900884722,No,High
+9,Urban Bakery,Bakery,4.6,212,Shop 151,Zirakpur,Mohali,Punjab,30.690908,76.64684,9003850546,No,High
+10,City Mart,Grocery Store,4.8,1480,Shop 135,Phase 7,Mohali,Punjab,30.704547,76.746926,9628748110,No,High
+11,City Fashion,Clothing Store,3.9,1107,Shop 246,Landran,Mohali,Punjab,30.725143,76.773918,9070808620,No,Low
+12,Golden Salon,Salon,3.9,884,Shop 134,Phase 7,Mohali,Punjab,30.709936,76.709366,9367442958,No,Low
+13,Golden Electronics,Electronics Shop,4.5,425,Shop 15,Phase 7,Mohali,Punjab,30.690959,76.714814,9761091387,No,High
+14,City Salon,Salon,4.3,496,Shop 237,Kharar,Mohali,Punjab,30.655781,76.673138,9920748235,No,Medium
+15,City Fashion,Clothing Store,3.3,1016,Shop 43,Phase 7,Mohali,Punjab,30.651803,76.776575,9517472473,Yes,Low
+16,Elite PG,PG/Hostel,4.8,70,Shop 159,Kharar,Mohali,Punjab,30.735278,76.716932,9532768261,No,High
+17,Modern Fitness,Gym,3.4,910,Shop 40,Landran,Mohali,Punjab,30.736611,76.676906,9095259839,No,Low
+18,Golden Fitness,Gym,4.1,91,Shop 226,Phase 7,Mohali,Punjab,30.756295,76.64559,9250193105,Yes,Low
+19,Punjab Cafe,Cafe,4.1,650,Shop 278,Phase 10,Mohali,Punjab,30.642362,76.678535,9327932361,Yes,Low
+20,Punjab Academy,Coaching Institute,4.1,1082,Shop 189,Sector 71,Mohali,Punjab,30.720011,76.670149,9392020538,No,Medium
+21,Punjab Salon,Salon,4.0,411,Shop 248,Airport Road,Mohali,Punjab,30.62646,76.780632,9183961597,No,Medium
+22,Prime Fitness,Gym,3.5,878,Shop 166,Kharar,Mohali,Punjab,30.627446,76.783946,9418487431,Yes,Low
+23,Golden Mart,Grocery Store,4.7,234,Shop 183,Sector 70,Mohali,Punjab,30.691701,76.796042,9208414395,No,High
+24,Prime Fitness,Gym,4.7,997,Shop 171,Phase 7,Mohali,Punjab,30.631254,76.755241,9760222318,No,High
+25,Prime Salon,Salon,4.4,68,Shop 92,Kharar,Mohali,Punjab,30.609891,76.772178,9649420763,Yes,Low
+26,Golden Hotel,Hotel,4.9,305,Shop 40,Zirakpur,Mohali,Punjab,30.647673,76.693528,9634974596,Yes,Low
+27,Singh Fitness,Gym,3.6,1282,Shop 113,Kharar,Mohali,Punjab,30.690009,76.668841,9330490324,No,Low
+28,Prime Electronics,Electronics Shop,4.2,1433,Shop 70,Phase 7,Mohali,Punjab,30.627189,76.700306,9020482474,Yes,Low
+29,Modern Hotel,Hotel,4.5,1271,Shop 173,Phase 10,Mohali,Punjab,30.685225,76.707619,9259944440,Yes,Low
+30,Royal Electronics,Electronics Shop,4.6,748,Shop 198,Sector 70,Mohali,Punjab,30.73886,76.747429,9544075820,No,High
+31,City Fashion,Clothing Store,4.8,314,Shop 134,Phase 7,Mohali,Punjab,30.614665,76.794894,9257816345,No,High
+32,Green PG,PG/Hostel,3.6,936,Shop 239,Kharar,Mohali,Punjab,30.730435,76.728933,9716571911,No,Low
+33,Royal PG,PG/Hostel,3.4,547,Shop 83,Phase 10,Mohali,Punjab,30.729478,76.751947,9707651832,No,Low
+34,Prime Dental Clinic,Dental Clinic,3.5,1059,Shop 202,Sector 70,Mohali,Punjab,30.697648,76.700549,9067018240,No,Low
+35,City Fitness,Gym,4.2,1256,Shop 67,Landran,Mohali,Punjab,30.717046,76.69073,9643720095,No,Medium
+36,Punjab Academy,Coaching Institute,3.9,779,Shop 163,Sector 71,Mohali,Punjab,30.631697,76.75198,9758989236,No,Low
+37,Golden Electronics,Electronics Shop,4.7,887,Shop 133,Sector 71,Mohali,Punjab,30.714241,76.679701,9031844419,Yes,Low
+38,Royal Dental Clinic,Dental Clinic,3.8,403,Shop 245,Zirakpur,Mohali,Punjab,30.737572,76.736412,9864200665,Yes,Low
+39,City Electronics,Electronics Shop,4.9,1476,Shop 102,Phase 10,Mohali,Punjab,30.708929,76.772349,9235066851,No,High
+40,Prime Bakery,Bakery,3.9,1321,Shop 200,Landran,Mohali,Punjab,30.738789,76.671066,9841001362,No,Low
+41,Modern Fitness,Gym,3.3,356,Shop 187,Zirakpur,Mohali,Punjab,30.675562,76.713512,9825108134,Yes,Low
+42,Modern Hotel,Hotel,4.4,984,Shop 267,Sector 71,Mohali,Punjab,30.703311,76.771044,9315310869,No,Medium
+43,Singh Dental Clinic,Dental Clinic,4.9,1121,Shop 286,Sector 70,Mohali,Punjab,30.651134,76.701478,9411383059,Yes,Low
+44,Modern Mart,Grocery Store,4.5,709,Shop 252,Zirakpur,Mohali,Punjab,30.704433,76.729437,9266627891,Yes,Low
+45,Modern Electronics,Electronics Shop,4.2,1028,Shop 146,Sector 71,Mohali,Punjab,30.734249,76.782822,9514211143,No,Medium
+46,Elite Medical Store,Medical Store,4.0,1331,Shop 192,Phase 10,Mohali,Punjab,30.626126,76.749434,9278915251,No,Medium
+47,Royal Academy,Coaching Institute,3.5,827,Shop 218,Sector 70,Mohali,Punjab,30.654409,76.643551,9552231007,No,Low
+48,Urban Mart,Grocery Store,4.6,1233,Shop 190,Phase 7,Mohali,Punjab,30.746966,76.653907,9612137850,No,High
+49,Royal Medical Store,Medical Store,3.9,242,Shop 173,Phase 10,Mohali,Punjab,30.649809,76.700439,9479714611,Yes,Low
+50,Royal Academy,Coaching Institute,3.8,848,Shop 297,Airport Road,Mohali,Punjab,30.628726,76.726035,9122457340,No,Low
+51,Singh Electronics,Electronics Shop,4.9,690,Shop 256,Phase 7,Mohali,Punjab,30.609775,76.646496,9167697983,No,High
+52,Singh Fashion,Clothing Store,4.7,1180,Shop 271,Kharar,Mohali,Punjab,30.726473,76.728628,9801502890,No,High
+53,Punjab Medical Store,Medical Store,3.7,1063,Shop 144,Sector 70,Mohali,Punjab,30.733183,76.697855,9731146239,Yes,Low
+54,Singh PG,PG/Hostel,4.2,852,Shop 104,Sector 71,Mohali,Punjab,30.667093,76.726753,9027446618,No,Medium
+55,Singh Dhaba,Restaurant,3.3,1296,Shop 100,Landran,Mohali,Punjab,30.695799,76.760963,9296034257,Yes,Low
+56,Golden Medical Store,Medical Store,4.2,1156,Shop 48,Landran,Mohali,Punjab,30.672517,76.660852,9889565765,No,Medium
+57,Elite Dhaba,Restaurant,4.5,637,Shop 171,Phase 7,Mohali,Punjab,30.745589,76.713563,9725385412,No,High
+58,Green PG,PG/Hostel,4.3,611,Shop 27,Airport Road,Mohali,Punjab,30.682182,76.719437,9672367938,Yes,Low
+59,Urban Mart,Grocery Store,4.5,1253,Shop 126,Phase 10,Mohali,Punjab,30.652478,76.704819,9386394749,Yes,Low
+60,Prime Salon,Salon,5.0,1068,Shop 56,Sector 70,Mohali,Punjab,30.603076,76.658629,9959688468,Yes,Low
+61,City Bakery,Bakery,4.7,627,Shop 215,Kharar,Mohali,Punjab,30.625101,76.684497,9943890965,No,High
+62,Golden Cafe,Cafe,4.3,1176,Shop 52,Sector 71,Mohali,Punjab,30.728445,76.684616,9815790176,Yes,Low
+63,Golden Hotel,Hotel,4.0,233,Shop 170,Kharar,Mohali,Punjab,30.721425,76.702221,9084513345,No,Medium
+64,Punjab Mart,Grocery Store,3.9,951,Shop 218,Sector 71,Mohali,Punjab,30.719856,76.653503,9525041597,Yes,Low
+65,Modern Fashion,Clothing Store,4.1,402,Shop 193,Sector 71,Mohali,Punjab,30.607042,76.688207,9820001748,No,Medium
+66,Golden Salon,Salon,3.3,650,Shop 191,Phase 7,Mohali,Punjab,30.636919,76.727797,9326405874,No,Low
+67,Green Fashion,Clothing Store,4.8,1132,Shop 121,Airport Road,Mohali,Punjab,30.607223,76.755324,9502078175,No,High
+68,Modern Mart,Grocery Store,3.7,240,Shop 279,Landran,Mohali,Punjab,30.601073,76.664694,9442693016,No,Low
+69,Modern Hotel,Hotel,4.2,25,Shop 205,Sector 70,Mohali,Punjab,30.744191,76.737646,9527375096,No,Medium
+70,Singh Fashion,Clothing Store,3.5,42,Shop 201,Phase 10,Mohali,Punjab,30.653306,76.772754,9419594292,Yes,Low
+71,Punjab Hotel,Hotel,4.5,1100,Shop 256,Sector 70,Mohali,Punjab,30.650084,76.726781,9375761553,Yes,Low
+72,Singh Hotel,Hotel,3.3,81,Shop 237,Sector 70,Mohali,Punjab,30.653962,76.667951,9816183144,Yes,Low
+73,Elite Fitness,Gym,3.5,281,Shop 247,Sector 71,Mohali,Punjab,30.718966,76.676135,9577166139,No,Low
+74,Urban Medical Store,Medical Store,3.8,646,Shop 57,Kharar,Mohali,Punjab,30.739296,76.66812,9971298408,Yes,Low
+75,Urban Dhaba,Restaurant,3.5,353,Shop 213,Zirakpur,Mohali,Punjab,30.632321,76.769531,9398225137,No,Low
+76,Singh Salon,Salon,4.8,538,Shop 260,Landran,Mohali,Punjab,30.64824,76.646247,9941543724,Yes,Low
+77,Golden Dental Clinic,Dental Clinic,3.8,909,Shop 284,Phase 7,Mohali,Punjab,30.755905,76.725656,9977609889,Yes,Low
+78,Royal PG,PG/Hostel,4.9,483,Shop 297,Landran,Mohali,Punjab,30.691279,76.646026,9817755590,No,High
+79,Punjab PG,PG/Hostel,3.6,1471,Shop 162,Sector 71,Mohali,Punjab,30.713036,76.741662,9035892268,No,Low
+80,Royal Dhaba,Restaurant,3.4,790,Shop 191,Phase 7,Mohali,Punjab,30.629827,76.725362,9659571884,Yes,Low
+81,Prime Salon,Salon,4.2,59,Shop 226,Phase 10,Mohali,Punjab,30.7066,76.748105,9914627573,No,Medium
+82,Green Dhaba,Restaurant,4.0,422,Shop 298,Kharar,Mohali,Punjab,30.603117,76.730654,9436180797,No,Medium
+83,Elite PG,PG/Hostel,4.8,31,Shop 24,Sector 71,Mohali,Punjab,30.693437,76.676478,9178087241,No,High
+84,Elite Electronics,Electronics Shop,4.1,1359,Shop 53,Sector 71,Mohali,Punjab,30.619597,76.674963,9926636457,No,Medium
+85,Singh Cafe,Cafe,3.2,766,Shop 152,Zirakpur,Mohali,Punjab,30.630752,76.68908,9739527171,No,Low
+86,Elite Mart,Grocery Store,4.6,442,Shop 276,Phase 7,Mohali,Punjab,30.741023,76.679138,9734436552,No,High
+87,Golden Hotel,Hotel,3.2,926,Shop 266,Airport Road,Mohali,Punjab,30.71261,76.742106,9066499538,Yes,Low
+88,Modern Electronics,Electronics Shop,3.4,1052,Shop 93,Zirakpur,Mohali,Punjab,30.605982,76.767673,9871969320,No,Low
+89,Green Fashion,Clothing Store,4.1,1227,Shop 89,Phase 10,Mohali,Punjab,30.642319,76.656065,9304911015,No,Medium
+90,Elite Dental Clinic,Dental Clinic,4.1,1360,Shop 157,Sector 70,Mohali,Punjab,30.683531,76.683361,9555698574,No,Medium
+91,Singh Cafe,Cafe,4.5,175,Shop 208,Phase 10,Mohali,Punjab,30.749905,76.715089,9148876696,No,High
+92,Elite PG,PG/Hostel,4.2,862,Shop 20,Landran,Mohali,Punjab,30.729509,76.73234,9929300579,No,Medium
+93,Royal PG,PG/Hostel,4.2,419,Shop 289,Phase 7,Mohali,Punjab,30.727729,76.672413,9720627418,No,Medium
+94,Modern Fashion,Clothing Store,4.3,828,Shop 218,Phase 10,Mohali,Punjab,30.605851,76.672622,9979356721,Yes,Low
+95,City Fashion,Clothing Store,3.8,886,Shop 254,Kharar,Mohali,Punjab,30.750426,76.702169,9113366978,No,Low
+96,Urban Dental Clinic,Dental Clinic,4.2,483,Shop 89,Phase 7,Mohali,Punjab,30.624948,76.669718,9977864561,Yes,Low
+97,Green Academy,Coaching Institute,4.4,844,Shop 3,Zirakpur,Mohali,Punjab,30.734859,76.667021,9176097456,Yes,Low
+98,Urban Fashion,Clothing Store,4.4,1339,Shop 37,Sector 70,Mohali,Punjab,30.682874,76.793354,9545802795,No,Medium
+99,Modern Dhaba,Restaurant,5.0,426,Shop 167,Kharar,Mohali,Punjab,30.615962,76.679702,9473208295,No,High
+100,Golden Mart,Grocery Store,3.4,1239,Shop 158,Sector 70,Mohali,Punjab,30.691838,76.740866,9139624623,Yes,Low
+101,Modern Fashion,Clothing Store,3.5,1498,Shop 4,Landran,Mohali,Punjab,30.62804,76.698797,9837209088,Yes,Low
+102,Royal Fitness,Gym,3.6,383,Shop 172,Phase 10,Mohali,Punjab,30.711207,76.648687,9369667676,No,Low
+103,Green Bakery,Bakery,3.3,1419,Shop 71,Kharar,Mohali,Punjab,30.721006,76.688904,9770558240,No,Low
+104,Singh Dhaba,Restaurant,3.5,263,Shop 175,Airport Road,Mohali,Punjab,30.751981,76.737162,9727798855,No,Low
+105,Royal Fashion,Clothing Store,3.6,53,Shop 222,Airport Road,Mohali,Punjab,30.63752,76.646358,9837522869,Yes,Low
+106,Prime Mart,Grocery Store,3.8,402,Shop 24,Phase 7,Mohali,Punjab,30.659615,76.641479,9057779877,No,Low
+107,Elite Academy,Coaching Institute,4.0,445,Shop 274,Phase 7,Mohali,Punjab,30.605624,76.739144,9017649304,Yes,Low
+108,Green Hotel,Hotel,3.4,737,Shop 104,Sector 71,Mohali,Punjab,30.699037,76.765193,9269699754,Yes,Low
+109,Prime Dhaba,Restaurant,3.9,463,Shop 174,Sector 70,Mohali,Punjab,30.62435,76.786639,9508187892,No,Low
+110,Urban Medical Store,Medical Store,4.2,169,Shop 131,Sector 71,Mohali,Punjab,30.711234,76.716732,9335396661,Yes,Low
+111,Elite Fashion,Clothing Store,3.6,392,Shop 197,Phase 7,Mohali,Punjab,30.612241,76.647884,9580201013,No,Low
+112,City Academy,Coaching Institute,3.6,1076,Shop 144,Zirakpur,Mohali,Punjab,30.620002,76.696129,9408164638,No,Low
+113,Royal Academy,Coaching Institute,3.5,1352,Shop 136,Phase 10,Mohali,Punjab,30.678861,76.651901,9210708472,No,Low
+114,Singh Medical Store,Medical Store,3.9,1284,Shop 160,Zirakpur,Mohali,Punjab,30.611198,76.767926,9859170665,No,Low
+115,Punjab PG,PG/Hostel,4.1,895,Shop 133,Kharar,Mohali,Punjab,30.669571,76.697413,9590215520,Yes,Low
+116,Prime Fitness,Gym,4.8,959,Shop 110,Airport Road,Mohali,Punjab,30.641539,76.764166,9343744158,No,High
+117,Modern Medical Store,Medical Store,3.6,1147,Shop 28,Sector 70,Mohali,Punjab,30.699067,76.708656,9374639225,No,Low
+118,City Electronics,Electronics Shop,3.8,1273,Shop 133,Zirakpur,Mohali,Punjab,30.621682,76.716704,9687163948,No,Low
+119,Punjab Electronics,Electronics Shop,3.7,1009,Shop 92,Phase 10,Mohali,Punjab,30.64171,76.654636,9253549754,No,Low
+120,Elite Medical Store,Medical Store,3.4,698,Shop 60,Phase 10,Mohali,Punjab,30.688433,76.793449,9339411768,No,Low
+121,Green PG,PG/Hostel,4.7,637,Shop 44,Sector 70,Mohali,Punjab,30.745195,76.65044,9443533444,No,High
+122,Royal Fitness,Gym,4.0,633,Shop 79,Airport Road,Mohali,Punjab,30.655752,76.66591,9400700413,Yes,Low
+123,Singh Bakery,Bakery,3.9,655,Shop 285,Sector 70,Mohali,Punjab,30.66219,76.680384,9849554603,No,Low
+124,Green Fashion,Clothing Store,3.4,443,Shop 243,Landran,Mohali,Punjab,30.737675,76.644287,9206346079,No,Low
+125,Royal Fitness,Gym,4.0,930,Shop 160,Airport Road,Mohali,Punjab,30.756683,76.645126,9146536592,No,Medium
+126,Urban Mart,Grocery Store,3.9,713,Shop 230,Phase 10,Mohali,Punjab,30.662807,76.685896,9982344709,No,Low
+127,Golden Fitness,Gym,5.0,649,Shop 18,Sector 71,Mohali,Punjab,30.758024,76.760436,9122911608,No,High
+128,Elite Dhaba,Restaurant,4.7,238,Shop 144,Landran,Mohali,Punjab,30.73783,76.716063,9501730762,No,High
+129,Singh Mart,Grocery Store,4.7,769,Shop 176,Landran,Mohali,Punjab,30.655948,76.659759,9152912612,No,High
+130,Green Academy,Coaching Institute,4.2,1466,Shop 82,Landran,Mohali,Punjab,30.640929,76.688694,9439198763,No,Medium
+131,City Bakery,Bakery,4.6,165,Shop 252,Phase 10,Mohali,Punjab,30.743785,76.770319,9180263472,No,High
+132,Punjab Academy,Coaching Institute,4.5,689,Shop 199,Zirakpur,Mohali,Punjab,30.639933,76.734157,9909616119,Yes,Low
+133,City Fashion,Clothing Store,4.7,1061,Shop 267,Sector 71,Mohali,Punjab,30.717501,76.653317,9217488782,Yes,Low
+134,Punjab Fashion,Clothing Store,3.9,650,Shop 75,Sector 70,Mohali,Punjab,30.63119,76.737979,9606439373,No,Low
+135,Green Academy,Coaching Institute,3.2,724,Shop 208,Sector 71,Mohali,Punjab,30.646902,76.651302,9321433116,No,Low
+136,Elite Electronics,Electronics Shop,4.5,1202,Shop 159,Kharar,Mohali,Punjab,30.726928,76.6901,9732563621,Yes,Low
+137,Modern Hotel,Hotel,4.4,1411,Shop 195,Sector 71,Mohali,Punjab,30.689313,76.728981,9581564913,No,Medium
+138,Singh Fitness,Gym,4.5,444,Shop 62,Sector 71,Mohali,Punjab,30.753261,76.675187,9190358744,No,High
+139,Punjab Fitness,Gym,4.1,534,Shop 164,Sector 71,Mohali,Punjab,30.641208,76.657048,9771874476,Yes,Low
+140,Urban Electronics,Electronics Shop,5.0,823,Shop 249,Kharar,Mohali,Punjab,30.71904,76.673197,9123907831,No,High
+141,Golden Cafe,Cafe,3.5,199,Shop 150,Kharar,Mohali,Punjab,30.614864,76.727509,9776683229,No,Low
+142,Golden Medical Store,Medical Store,3.4,1203,Shop 96,Phase 7,Mohali,Punjab,30.752571,76.654337,9285058793,No,Low
+143,Urban Medical Store,Medical Store,3.5,382,Shop 142,Sector 71,Mohali,Punjab,30.695885,76.719666,9124757581,No,Low
+144,Elite Dental Clinic,Dental Clinic,3.5,1240,Shop 110,Sector 71,Mohali,Punjab,30.728186,76.755458,9330263058,No,Low
+145,Prime Mart,Grocery Store,4.8,310,Shop 212,Landran,Mohali,Punjab,30.73419,76.643603,9632431503,Yes,Low
+146,Singh Dental Clinic,Dental Clinic,4.2,733,Shop 295,Airport Road,Mohali,Punjab,30.667112,76.66472,9726366210,No,Medium
+147,Golden Cafe,Cafe,3.2,81,Shop 48,Phase 10,Mohali,Punjab,30.678176,76.777421,9866353272,No,Low
+148,Urban Academy,Coaching Institute,4.3,304,Shop 282,Phase 10,Mohali,Punjab,30.632176,76.799084,9410861665,No,Medium
+149,Royal Salon,Salon,4.1,1019,Shop 103,Sector 71,Mohali,Punjab,30.658306,76.745247,9638757428,Yes,Low
+150,Modern PG,PG/Hostel,4.3,93,Shop 45,Sector 70,Mohali,Punjab,30.701584,76.75333,9913413508,No,Medium
+151,Prime Hotel,Hotel,4.0,1256,Shop 285,Sector 71,Mohali,Punjab,30.703507,76.646215,9645581521,No,Medium
+152,Singh Dental Clinic,Dental Clinic,4.7,1425,Shop 270,Phase 7,Mohali,Punjab,30.686389,76.657611,9680772246,Yes,Low
+153,Green Dental Clinic,Dental Clinic,3.9,1015,Shop 241,Landran,Mohali,Punjab,30.613496,76.774716,9954220821,Yes,Low
+154,Modern PG,PG/Hostel,3.8,599,Shop 15,Airport Road,Mohali,Punjab,30.690282,76.703854,9363640845,No,Low
+155,Elite Electronics,Electronics Shop,4.6,145,Shop 66,Kharar,Mohali,Punjab,30.612705,76.692422,9781678617,Yes,Low
+156,Golden PG,PG/Hostel,4.7,140,Shop 99,Zirakpur,Mohali,Punjab,30.652363,76.717269,9785208524,Yes,Low
+157,Golden Medical Store,Medical Store,4.4,926,Shop 201,Sector 70,Mohali,Punjab,30.681062,76.677859,9355605045,No,Medium
+158,Singh Fashion,Clothing Store,4.6,385,Shop 235,Kharar,Mohali,Punjab,30.650732,76.687892,9165570768,Yes,Low
+159,Singh Mart,Grocery Store,3.2,922,Shop 24,Airport Road,Mohali,Punjab,30.631411,76.709567,9903308981,Yes,Low
+160,Green Cafe,Cafe,3.7,469,Shop 191,Phase 10,Mohali,Punjab,30.616629,76.640116,9477497071,No,Low
+161,City Medical Store,Medical Store,4.9,1046,Shop 55,Airport Road,Mohali,Punjab,30.627651,76.799517,9323239910,No,High
+162,Urban Academy,Coaching Institute,3.7,1344,Shop 170,Sector 70,Mohali,Punjab,30.613089,76.669056,9966207653,No,Low
+163,Elite Medical Store,Medical Store,3.7,537,Shop 190,Phase 7,Mohali,Punjab,30.602568,76.646884,9609208925,No,Low
+164,Green Academy,Coaching Institute,4.7,1117,Shop 118,Landran,Mohali,Punjab,30.730547,76.653866,9781371516,Yes,Low
+165,Green Cafe,Cafe,4.7,298,Shop 248,Kharar,Mohali,Punjab,30.755172,76.653054,9157150135,Yes,Low
+166,City Electronics,Electronics Shop,5.0,1220,Shop 260,Airport Road,Mohali,Punjab,30.604826,76.646464,9842524513,Yes,Low
+167,Royal Dhaba,Restaurant,5.0,102,Shop 218,Kharar,Mohali,Punjab,30.64276,76.756709,9310505730,No,High
+168,Urban Electronics,Electronics Shop,3.3,836,Shop 52,Zirakpur,Mohali,Punjab,30.729132,76.680336,9397495308,Yes,Low
+169,Prime Hotel,Hotel,4.7,1268,Shop 41,Airport Road,Mohali,Punjab,30.658503,76.663625,9921603916,No,High
+170,Modern Cafe,Cafe,3.5,393,Shop 135,Phase 7,Mohali,Punjab,30.650341,76.658823,9103830458,No,Low
+171,Urban Bakery,Bakery,3.4,1382,Shop 208,Airport Road,Mohali,Punjab,30.697906,76.678787,9149194842,No,Low
+172,Green Fitness,Gym,4.8,690,Shop 7,Zirakpur,Mohali,Punjab,30.73512,76.794548,9390050173,No,High
+173,Modern Cafe,Cafe,3.9,337,Shop 110,Sector 71,Mohali,Punjab,30.707654,76.757713,9734439341,No,Low
+174,City Dhaba,Restaurant,3.4,1161,Shop 155,Kharar,Mohali,Punjab,30.736875,76.654117,9871119652,No,Low
+175,Punjab Salon,Salon,4.0,1045,Shop 153,Kharar,Mohali,Punjab,30.675388,76.788723,9524841091,Yes,Low
+176,Modern Fitness,Gym,3.9,1256,Shop 132,Phase 10,Mohali,Punjab,30.622435,76.76453,9374015130,No,Low
+177,Punjab Bakery,Bakery,3.7,645,Shop 51,Kharar,Mohali,Punjab,30.612102,76.76608,9079058695,Yes,Low
+178,Prime PG,PG/Hostel,3.8,979,Shop 129,Phase 10,Mohali,Punjab,30.738459,76.77209,9736761219,Yes,Low
+179,Urban Dental Clinic,Dental Clinic,3.6,1407,Shop 25,Kharar,Mohali,Punjab,30.71629,76.780331,9544671171,Yes,Low
+180,Royal Electronics,Electronics Shop,3.7,257,Shop 110,Sector 70,Mohali,Punjab,30.724056,76.649142,9380108565,Yes,Low
+181,Singh Bakery,Bakery,4.5,217,Shop 94,Phase 10,Mohali,Punjab,30.715569,76.753661,9358602395,No,High
+182,Singh PG,PG/Hostel,3.8,1498,Shop 66,Airport Road,Mohali,Punjab,30.600605,76.671841,9105084513,No,Low
+183,Green Dental Clinic,Dental Clinic,4.5,726,Shop 167,Airport Road,Mohali,Punjab,30.64597,76.758683,9138534653,No,High
+184,City Dhaba,Restaurant,3.6,892,Shop 270,Kharar,Mohali,Punjab,30.692077,76.714612,9625064240,No,Low
+185,Golden Cafe,Cafe,3.4,1223,Shop 247,Zirakpur,Mohali,Punjab,30.700381,76.785593,9904230924,Yes,Low
+186,Green Electronics,Electronics Shop,3.6,1331,Shop 241,Landran,Mohali,Punjab,30.658718,76.72795,9834199444,No,Low
+187,Elite Electronics,Electronics Shop,4.7,440,Shop 124,Phase 7,Mohali,Punjab,30.68752,76.742394,9033458772,No,High
+188,Urban Dental Clinic,Dental Clinic,3.8,1427,Shop 180,Sector 70,Mohali,Punjab,30.721158,76.758912,9302260043,No,Low
+189,Urban Hotel,Hotel,4.4,1455,Shop 178,Phase 7,Mohali,Punjab,30.710082,76.712549,9430135866,No,Medium
+190,Singh Cafe,Cafe,5.0,708,Shop 236,Phase 7,Mohali,Punjab,30.720283,76.668209,9801719334,No,High
+191,City Electronics,Electronics Shop,5.0,973,Shop 240,Sector 70,Mohali,Punjab,30.670059,76.652935,9141821185,No,High
+192,Urban Dhaba,Restaurant,3.9,768,Shop 250,Zirakpur,Mohali,Punjab,30.717414,76.714133,9262065699,No,Low
+193,Singh Academy,Coaching Institute,3.4,865,Shop 34,Phase 10,Mohali,Punjab,30.711685,76.76794,9028455065,Yes,Low
+194,City PG,PG/Hostel,4.0,322,Shop 179,Kharar,Mohali,Punjab,30.697773,76.697315,9624022023,Yes,Low
+195,Urban Salon,Salon,3.7,36,Shop 134,Sector 70,Mohali,Punjab,30.745155,76.66366,9828852372,Yes,Low
+196,Prime PG,PG/Hostel,4.1,492,Shop 53,Phase 10,Mohali,Punjab,30.646259,76.751958,9027513486,No,Medium
+197,Singh Fashion,Clothing Store,4.1,643,Shop 223,Sector 71,Mohali,Punjab,30.636596,76.649435,9302250260,No,Medium
+198,Punjab Hotel,Hotel,3.4,97,Shop 141,Phase 7,Mohali,Punjab,30.737663,76.789803,9348606854,Yes,Low
+199,Prime Salon,Salon,4.6,1416,Shop 60,Phase 7,Mohali,Punjab,30.697304,76.704082,9742060295,No,High
+200,Modern Dhaba,Restaurant,4.0,499,Shop 81,Zirakpur,Mohali,Punjab,30.709975,76.750861,9308582653,Yes,Low
+201,City Dhaba,Restaurant,4.1,1257,Shop 219,Phase 7,Mohali,Punjab,30.647424,76.707144,9556770537,Yes,Low
+202,Elite Dental Clinic,Dental Clinic,4.3,738,Shop 1,Zirakpur,Mohali,Punjab,30.725681,76.760457,9486120401,Yes,Low
+203,City Hotel,Hotel,3.4,6,Shop 35,Sector 70,Mohali,Punjab,30.661366,76.654003,9859289538,Yes,Low
+204,Royal Fashion,Clothing Store,4.2,1059,Shop 298,Sector 70,Mohali,Punjab,30.745966,76.721141,9586838014,Yes,Low
+205,Prime Hotel,Hotel,4.3,1478,Shop 241,Sector 70,Mohali,Punjab,30.701977,76.662524,9824096007,Yes,Low
+206,Prime Hotel,Hotel,4.0,1120,Shop 196,Phase 7,Mohali,Punjab,30.746269,76.737398,9292066683,No,Medium
+207,Punjab Salon,Salon,4.0,841,Shop 92,Zirakpur,Mohali,Punjab,30.753758,76.703691,9289709325,Yes,Low
+208,Urban Cafe,Cafe,4.1,914,Shop 8,Phase 7,Mohali,Punjab,30.658802,76.775912,9571473201,Yes,Low
+209,Royal Fashion,Clothing Store,4.8,1448,Shop 79,Sector 70,Mohali,Punjab,30.700328,76.722834,9835333228,No,High
+210,Urban Dental Clinic,Dental Clinic,3.4,309,Shop 126,Landran,Mohali,Punjab,30.636911,76.726166,9996970010,No,Low
+211,City Mart,Grocery Store,4.1,427,Shop 95,Sector 71,Mohali,Punjab,30.633714,76.678296,9933210683,Yes,Low
+212,Green Academy,Coaching Institute,4.6,400,Shop 140,Airport Road,Mohali,Punjab,30.674036,76.700388,9817698571,Yes,Low
+213,Royal Dhaba,Restaurant,3.8,1318,Shop 180,Airport Road,Mohali,Punjab,30.721306,76.767328,9586188328,Yes,Low
+214,Golden Dhaba,Restaurant,4.1,454,Shop 72,Airport Road,Mohali,Punjab,30.703089,76.760292,9454617947,No,Medium
+215,Royal Medical Store,Medical Store,4.2,523,Shop 97,Zirakpur,Mohali,Punjab,30.616472,76.782329,9088795010,No,Medium
+216,Green Mart,Grocery Store,4.5,131,Shop 59,Phase 10,Mohali,Punjab,30.632431,76.662236,9876782099,No,High
+217,Punjab Cafe,Cafe,3.3,1212,Shop 25,Phase 10,Mohali,Punjab,30.711348,76.687957,9906005742,No,Low
+218,Royal Hotel,Hotel,4.5,412,Shop 285,Landran,Mohali,Punjab,30.739733,76.69694,9282194124,No,High
+219,Punjab PG,PG/Hostel,4.0,1293,Shop 94,Phase 10,Mohali,Punjab,30.612809,76.684187,9843208360,No,Medium
+220,City PG,PG/Hostel,4.5,912,Shop 298,Zirakpur,Mohali,Punjab,30.740638,76.758695,9421530987,No,High
+221,Elite Mart,Grocery Store,4.8,1216,Shop 265,Airport Road,Mohali,Punjab,30.632352,76.787006,9511663488,No,High
+222,City Fashion,Clothing Store,4.5,1241,Shop 125,Sector 71,Mohali,Punjab,30.633999,76.720237,9775941817,Yes,Low
+223,Singh Dhaba,Restaurant,3.4,684,Shop 118,Kharar,Mohali,Punjab,30.7504,76.661022,9705156526,Yes,Low
+224,Modern Electronics,Electronics Shop,4.6,832,Shop 105,Zirakpur,Mohali,Punjab,30.699432,76.657672,9008628861,No,High
+225,Prime Fitness,Gym,4.9,705,Shop 38,Zirakpur,Mohali,Punjab,30.702406,76.745055,9924881205,Yes,Low
+226,Golden Cafe,Cafe,3.9,959,Shop 153,Sector 71,Mohali,Punjab,30.745142,76.704891,9356578420,No,Low
+227,Green Cafe,Cafe,4.6,657,Shop 117,Airport Road,Mohali,Punjab,30.643649,76.742552,9112242667,No,High
+228,Punjab Hotel,Hotel,4.6,771,Shop 71,Phase 10,Mohali,Punjab,30.720192,76.752964,9069064062,No,High
+229,City Fashion,Clothing Store,3.3,980,Shop 42,Kharar,Mohali,Punjab,30.637958,76.793371,9005348523,No,Low
+230,Singh Academy,Coaching Institute,3.6,1485,Shop 239,Phase 7,Mohali,Punjab,30.689501,76.678392,9814609460,Yes,Low
+231,City PG,PG/Hostel,3.4,1357,Shop 126,Phase 7,Mohali,Punjab,30.738548,76.678235,9370903129,No,Low
+232,Prime Medical Store,Medical Store,4.8,165,Shop 11,Zirakpur,Mohali,Punjab,30.606284,76.705075,9658624373,No,High
+233,Singh Academy,Coaching Institute,4.2,254,Shop 124,Phase 10,Mohali,Punjab,30.646061,76.771556,9665789175,Yes,Low
+234,Urban Bakery,Bakery,3.4,194,Shop 178,Zirakpur,Mohali,Punjab,30.758329,76.7236,9767759034,Yes,Low
+235,Elite Fashion,Clothing Store,4.0,1393,Shop 125,Zirakpur,Mohali,Punjab,30.642357,76.720112,9722711082,No,Medium
+236,Punjab Bakery,Bakery,3.2,1329,Shop 122,Landran,Mohali,Punjab,30.659796,76.710366,9032049900,Yes,Low
+237,Green Dental Clinic,Dental Clinic,4.7,344,Shop 131,Sector 71,Mohali,Punjab,30.753098,76.753999,9279219283,No,High
+238,Singh Bakery,Bakery,4.2,205,Shop 291,Airport Road,Mohali,Punjab,30.751383,76.761559,9838653811,Yes,Low
+239,Singh Electronics,Electronics Shop,4.2,527,Shop 81,Sector 71,Mohali,Punjab,30.751727,76.753401,9078206929,No,Medium
+240,Urban Salon,Salon,4.3,62,Shop 194,Landran,Mohali,Punjab,30.6513,76.745457,9700432509,No,Medium
+241,Green Mart,Grocery Store,4.6,471,Shop 178,Zirakpur,Mohali,Punjab,30.669749,76.688387,9389656341,Yes,Low
+242,Prime Cafe,Cafe,4.3,1464,Shop 135,Phase 7,Mohali,Punjab,30.750667,76.713168,9815476005,Yes,Low
+243,Elite Electronics,Electronics Shop,3.3,922,Shop 136,Phase 10,Mohali,Punjab,30.685455,76.651639,9312219741,No,Low
+244,Urban PG,PG/Hostel,3.8,357,Shop 19,Airport Road,Mohali,Punjab,30.709273,76.720995,9119056898,Yes,Low
+245,Elite Cafe,Cafe,4.6,1387,Shop 97,Phase 10,Mohali,Punjab,30.615133,76.79298,9930475663,Yes,Low
+246,Punjab Salon,Salon,3.8,559,Shop 288,Sector 71,Mohali,Punjab,30.723291,76.660798,9687504331,No,Low
+247,Singh Dhaba,Restaurant,3.4,342,Shop 34,Kharar,Mohali,Punjab,30.627111,76.64329,9450060804,No,Low
+248,Elite Cafe,Cafe,4.5,165,Shop 69,Phase 10,Mohali,Punjab,30.641232,76.76557,9228040426,No,High
+249,Elite Fashion,Clothing Store,4.0,164,Shop 221,Phase 7,Mohali,Punjab,30.759209,76.6491,9709565480,Yes,Low
+250,Royal Fashion,Clothing Store,3.3,438,Shop 241,Phase 7,Mohali,Punjab,30.720418,76.677876,9473235443,No,Low
+251,Urban PG,PG/Hostel,3.4,181,Shop 176,Zirakpur,Mohali,Punjab,30.725435,76.782898,9690834658,Yes,Low
+252,City Academy,Coaching Institute,3.7,1195,Shop 246,Sector 70,Mohali,Punjab,30.614773,76.719081,9754328403,No,Low
+253,Prime Medical Store,Medical Store,4.1,240,Shop 226,Kharar,Mohali,Punjab,30.690048,76.71897,9781503423,No,Medium
+254,City Mart,Grocery Store,5.0,970,Shop 119,Sector 71,Mohali,Punjab,30.618853,76.640305,9187622137,No,High
+255,Modern Dental Clinic,Dental Clinic,4.5,328,Shop 126,Phase 7,Mohali,Punjab,30.629939,76.655374,9202788510,No,High
+256,Punjab Fitness,Gym,4.0,229,Shop 133,Landran,Mohali,Punjab,30.736352,76.761065,9123079392,Yes,Low
+257,Punjab Bakery,Bakery,4.5,409,Shop 7,Sector 70,Mohali,Punjab,30.716265,76.687882,9361982287,Yes,Low
+258,City Salon,Salon,3.8,1212,Shop 242,Landran,Mohali,Punjab,30.641249,76.765435,9834239166,No,Low
+259,Punjab Academy,Coaching Institute,3.8,594,Shop 190,Phase 7,Mohali,Punjab,30.717922,76.77512,9990043757,No,Low
+260,Golden PG,PG/Hostel,4.4,1400,Shop 241,Phase 7,Mohali,Punjab,30.631027,76.711745,9693016033,No,Medium
+261,Singh Medical Store,Medical Store,4.5,914,Shop 116,Airport Road,Mohali,Punjab,30.745472,76.648799,9887595243,No,High
+262,Elite Hotel,Hotel,4.0,1077,Shop 156,Zirakpur,Mohali,Punjab,30.737671,76.711565,9975528272,Yes,Low
+263,Punjab Electronics,Electronics Shop,3.9,1192,Shop 275,Zirakpur,Mohali,Punjab,30.749653,76.730643,9707594331,No,Low
+264,Green Salon,Salon,4.9,1083,Shop 115,Phase 10,Mohali,Punjab,30.691018,76.791532,9681867844,Yes,Low
+265,Elite Electronics,Electronics Shop,4.9,1152,Shop 170,Airport Road,Mohali,Punjab,30.673496,76.661363,9345252916,No,High
+266,Singh Salon,Salon,4.1,1476,Shop 242,Kharar,Mohali,Punjab,30.75957,76.645868,9016809546,No,Medium
+267,Royal Dhaba,Restaurant,3.5,192,Shop 71,Phase 7,Mohali,Punjab,30.716842,76.696598,9973183400,No,Low
+268,Punjab Fitness,Gym,4.9,240,Shop 246,Phase 10,Mohali,Punjab,30.701082,76.683984,9736728874,Yes,Low
+269,Punjab Fashion,Clothing Store,3.4,793,Shop 102,Zirakpur,Mohali,Punjab,30.665586,76.676727,9776104542,No,Low
+270,Green Salon,Salon,3.2,847,Shop 214,Landran,Mohali,Punjab,30.692609,76.695538,9684959395,No,Low
+271,Royal Mart,Grocery Store,3.8,1071,Shop 282,Sector 70,Mohali,Punjab,30.680132,76.653089,9838546128,Yes,Low
+272,Singh Mart,Grocery Store,3.5,17,Shop 87,Sector 71,Mohali,Punjab,30.638756,76.678362,9982211257,Yes,Low
+273,Punjab Electronics,Electronics Shop,4.0,858,Shop 125,Sector 71,Mohali,Punjab,30.61122,76.761839,9531453071,No,Medium
+274,Elite Bakery,Bakery,3.9,772,Shop 29,Sector 70,Mohali,Punjab,30.650484,76.76593,9537900082,Yes,Low
+275,City Electronics,Electronics Shop,4.4,1058,Shop 78,Sector 71,Mohali,Punjab,30.753161,76.7557,9593972108,No,Medium
+276,Urban Bakery,Bakery,4.9,1407,Shop 47,Airport Road,Mohali,Punjab,30.604635,76.747453,9336946044,No,High
+277,Golden Dental Clinic,Dental Clinic,4.4,671,Shop 86,Kharar,Mohali,Punjab,30.67004,76.764725,9554706619,No,Medium
+278,Green Fashion,Clothing Store,5.0,594,Shop 293,Landran,Mohali,Punjab,30.607723,76.796376,9735022220,Yes,Low
+279,Urban Fitness,Gym,3.7,324,Shop 69,Landran,Mohali,Punjab,30.642956,76.704652,9726373578,No,Low
+280,Elite Salon,Salon,4.5,969,Shop 290,Landran,Mohali,Punjab,30.626467,76.79753,9073739074,Yes,Low
+281,Green Fashion,Clothing Store,4.7,260,Shop 121,Phase 7,Mohali,Punjab,30.644243,76.781347,9731971818,No,High
+282,Singh Salon,Salon,3.9,381,Shop 49,Sector 70,Mohali,Punjab,30.715862,76.698776,9912958327,No,Low
+283,Royal Dhaba,Restaurant,4.4,1356,Shop 24,Kharar,Mohali,Punjab,30.64549,76.755649,9610265977,Yes,Low
+284,Urban Salon,Salon,4.4,371,Shop 282,Landran,Mohali,Punjab,30.685805,76.763915,9752570617,Yes,Low
+285,Green Fashion,Clothing Store,4.0,1410,Shop 146,Phase 10,Mohali,Punjab,30.730131,76.779002,9298151887,Yes,Low
+286,Singh Electronics,Electronics Shop,3.4,737,Shop 140,Landran,Mohali,Punjab,30.744588,76.682788,9542099847,No,Low
+287,Prime Dhaba,Restaurant,3.8,1110,Shop 226,Phase 7,Mohali,Punjab,30.712554,76.760748,9191365656,No,Low
+288,City Electronics,Electronics Shop,3.5,776,Shop 156,Zirakpur,Mohali,Punjab,30.684204,76.793015,9258366024,No,Low
+289,Punjab Dental Clinic,Dental Clinic,4.8,604,Shop 296,Landran,Mohali,Punjab,30.685054,76.66164,9921916174,No,High
+290,Modern Academy,Coaching Institute,3.5,1244,Shop 113,Landran,Mohali,Punjab,30.648064,76.669157,9490063677,No,Low
+291,Punjab PG,PG/Hostel,3.9,1077,Shop 148,Airport Road,Mohali,Punjab,30.642879,76.712886,9575009024,Yes,Low
+292,City Hotel,Hotel,4.1,613,Shop 203,Landran,Mohali,Punjab,30.735586,76.658955,9752763756,Yes,Low
+293,Golden Salon,Salon,4.8,360,Shop 220,Sector 71,Mohali,Punjab,30.737718,76.761228,9169832989,Yes,Low
+294,Royal Academy,Coaching Institute,4.3,1355,Shop 57,Phase 7,Mohali,Punjab,30.680455,76.758492,9194612850,Yes,Low
+295,Prime Fitness,Gym,3.5,583,Shop 8,Sector 71,Mohali,Punjab,30.657167,76.702949,9578353781,No,Low
+296,Golden Dhaba,Restaurant,4.2,1218,Shop 203,Kharar,Mohali,Punjab,30.680675,76.781472,9352693848,No,Medium
+297,Green Academy,Coaching Institute,3.6,1352,Shop 95,Landran,Mohali,Punjab,30.742276,76.666058,9791699205,Yes,Low
+298,Golden PG,PG/Hostel,4.1,1234,Shop 282,Landran,Mohali,Punjab,30.704213,76.732638,9333506171,No,Medium
+299,Golden Electronics,Electronics Shop,4.2,1352,Shop 201,Sector 70,Mohali,Punjab,30.674668,76.751352,9463786264,Yes,Low
+300,Elite Salon,Salon,4.5,954,Shop 121,Airport Road,Mohali,Punjab,30.698434,76.682085,9736303536,Yes,Low
+301,Singh Cafe,Cafe,4.6,1333,Shop 69,Kharar,Mohali,Punjab,30.696212,76.723878,9671309165,No,High
+302,Modern Hotel,Hotel,4.3,475,Shop 8,Phase 10,Mohali,Punjab,30.757179,76.782337,9929064228,Yes,Low
+303,Elite Dhaba,Restaurant,3.5,1270,Shop 291,Kharar,Mohali,Punjab,30.642689,76.67174,9951650928,No,Low
+304,Modern Bakery,Bakery,3.8,57,Shop 190,Sector 71,Mohali,Punjab,30.641708,76.761371,9437831910,No,Low
+305,Royal Dhaba,Restaurant,4.0,401,Shop 73,Phase 7,Mohali,Punjab,30.687094,76.701533,9367341408,Yes,Low
+306,Punjab Fashion,Clothing Store,3.4,462,Shop 275,Phase 7,Mohali,Punjab,30.731212,76.777503,9217419760,No,Low
+307,Punjab Fashion,Clothing Store,4.6,1160,Shop 281,Zirakpur,Mohali,Punjab,30.753676,76.643348,9153736425,No,High
+308,Elite Hotel,Hotel,4.5,1017,Shop 58,Zirakpur,Mohali,Punjab,30.720934,76.687542,9120139472,No,High
+309,Urban Dental Clinic,Dental Clinic,4.6,1216,Shop 49,Kharar,Mohali,Punjab,30.733557,76.79971,9201952582,No,High
+310,Punjab Salon,Salon,4.9,1022,Shop 286,Airport Road,Mohali,Punjab,30.645981,76.708696,9986127008,No,High
+311,Urban Academy,Coaching Institute,4.6,1107,Shop 244,Sector 70,Mohali,Punjab,30.759295,76.675425,9442231163,Yes,Low
+312,City Academy,Coaching Institute,4.7,1458,Shop 243,Landran,Mohali,Punjab,30.643502,76.764298,9906089096,No,High
+313,Green Fashion,Clothing Store,4.9,213,Shop 252,Kharar,Mohali,Punjab,30.647874,76.704561,9512269940,Yes,Low
+314,Green Salon,Salon,4.3,821,Shop 47,Airport Road,Mohali,Punjab,30.660359,76.755861,9144761627,No,Medium
+315,Punjab Fashion,Clothing Store,3.3,193,Shop 254,Airport Road,Mohali,Punjab,30.643594,76.745448,9681562430,Yes,Low
+316,Modern PG,PG/Hostel,3.7,683,Shop 297,Airport Road,Mohali,Punjab,30.687106,76.661525,9501355534,No,Low
+317,Modern Fitness,Gym,3.6,145,Shop 29,Zirakpur,Mohali,Punjab,30.701159,76.732055,9630741232,Yes,Low
+318,Punjab Fitness,Gym,4.5,796,Shop 114,Sector 70,Mohali,Punjab,30.668823,76.778549,9661285438,No,High
+319,Prime Dental Clinic,Dental Clinic,4.4,1478,Shop 275,Landran,Mohali,Punjab,30.747734,76.765277,9795338926,Yes,Low
+320,Prime Cafe,Cafe,4.9,565,Shop 289,Airport Road,Mohali,Punjab,30.680549,76.764982,9737437111,No,High
+321,Golden Hotel,Hotel,4.5,1393,Shop 176,Sector 71,Mohali,Punjab,30.680193,76.670878,9305237911,No,High
+322,Punjab Bakery,Bakery,5.0,948,Shop 207,Phase 7,Mohali,Punjab,30.633994,76.771311,9109551884,Yes,Low
+323,Punjab Salon,Salon,4.6,900,Shop 118,Landran,Mohali,Punjab,30.680391,76.751418,9227163582,No,High
+324,Royal Academy,Coaching Institute,4.1,1369,Shop 147,Sector 71,Mohali,Punjab,30.686093,76.643144,9411622863,No,Medium
+325,Prime Fashion,Clothing Store,4.1,584,Shop 98,Kharar,Mohali,Punjab,30.628554,76.797793,9885873796,Yes,Low
+326,Singh Fitness,Gym,4.3,261,Shop 245,Zirakpur,Mohali,Punjab,30.744564,76.756611,9848666607,No,Medium
+327,Elite Bakery,Bakery,3.7,576,Shop 272,Sector 70,Mohali,Punjab,30.670956,76.752411,9721525410,No,Low
+328,Modern Mart,Grocery Store,3.6,299,Shop 159,Sector 71,Mohali,Punjab,30.660245,76.753533,9814012611,No,Low
+329,Singh Electronics,Electronics Shop,4.9,1460,Shop 269,Landran,Mohali,Punjab,30.705921,76.781396,9976578415,No,High
+330,Urban Fashion,Clothing Store,3.3,247,Shop 130,Sector 71,Mohali,Punjab,30.603439,76.680415,9488891805,No,Low
+331,City Dhaba,Restaurant,3.7,1034,Shop 14,Zirakpur,Mohali,Punjab,30.742925,76.696135,9076304530,Yes,Low
+332,Singh PG,PG/Hostel,3.2,972,Shop 263,Landran,Mohali,Punjab,30.710907,76.771402,9237714135,Yes,Low
+333,Modern Mart,Grocery Store,4.6,859,Shop 30,Phase 10,Mohali,Punjab,30.704776,76.782883,9824918689,No,High
+334,Punjab Dhaba,Restaurant,4.1,684,Shop 61,Phase 10,Mohali,Punjab,30.611218,76.684059,9091453456,No,Medium
+335,Green Electronics,Electronics Shop,4.7,883,Shop 145,Sector 70,Mohali,Punjab,30.611528,76.723665,9508757509,No,High
+336,Singh Salon,Salon,3.5,1272,Shop 20,Phase 10,Mohali,Punjab,30.740755,76.756132,9759673394,No,Low
+337,Royal Hotel,Hotel,3.4,606,Shop 77,Sector 71,Mohali,Punjab,30.658026,76.720451,9592115222,Yes,Low
+338,Prime Electronics,Electronics Shop,3.7,60,Shop 125,Kharar,Mohali,Punjab,30.69497,76.711032,9373486374,Yes,Low
+339,Elite Bakery,Bakery,4.0,1114,Shop 179,Phase 7,Mohali,Punjab,30.654596,76.779925,9881140060,No,Medium
+340,Urban Electronics,Electronics Shop,3.6,701,Shop 233,Zirakpur,Mohali,Punjab,30.699212,76.771214,9064567273,Yes,Low
+341,City Academy,Coaching Institute,3.9,1443,Shop 213,Zirakpur,Mohali,Punjab,30.69325,76.653023,9167917007,Yes,Low
+342,Prime Fashion,Clothing Store,4.2,813,Shop 259,Kharar,Mohali,Punjab,30.630483,76.795441,9489201226,No,Medium
+343,Green Salon,Salon,4.0,682,Shop 163,Sector 71,Mohali,Punjab,30.634138,76.791588,9000193462,Yes,Low
+344,Prime Bakery,Bakery,3.4,714,Shop 211,Landran,Mohali,Punjab,30.661475,76.696489,9524563453,No,Low
+345,Prime Cafe,Cafe,4.6,650,Shop 103,Kharar,Mohali,Punjab,30.602792,76.787705,9111279167,No,High
+346,Punjab Fashion,Clothing Store,3.2,1119,Shop 144,Sector 71,Mohali,Punjab,30.752333,76.75647,9423985668,No,Low
+347,Modern Salon,Salon,4.8,1204,Shop 126,Sector 70,Mohali,Punjab,30.631014,76.69004,9397602238,Yes,Low
+348,Elite PG,PG/Hostel,4.6,138,Shop 252,Zirakpur,Mohali,Punjab,30.732443,76.758456,9449061105,No,High
+349,Golden Academy,Coaching Institute,4.5,540,Shop 122,Kharar,Mohali,Punjab,30.739173,76.76223,9545416923,Yes,Low
+350,Modern Fitness,Gym,3.9,1274,Shop 157,Phase 7,Mohali,Punjab,30.740249,76.711853,9981568450,No,Low
+351,Singh Cafe,Cafe,3.4,106,Shop 252,Kharar,Mohali,Punjab,30.733639,76.669108,9574640547,Yes,Low
+352,Urban Electronics,Electronics Shop,4.7,1052,Shop 58,Phase 7,Mohali,Punjab,30.674258,76.729198,9133968693,No,High
+353,City Salon,Salon,4.6,1306,Shop 77,Sector 70,Mohali,Punjab,30.741585,76.672568,9379377561,Yes,Low
+354,Royal Salon,Salon,4.4,564,Shop 165,Sector 70,Mohali,Punjab,30.68177,76.782906,9013819605,No,Medium
+355,Royal Electronics,Electronics Shop,5.0,277,Shop 179,Airport Road,Mohali,Punjab,30.640368,76.723973,9608708693,No,High
+356,Green Hotel,Hotel,3.5,274,Shop 173,Airport Road,Mohali,Punjab,30.731468,76.75307,9733667562,Yes,Low
+357,Urban Electronics,Electronics Shop,3.6,514,Shop 244,Kharar,Mohali,Punjab,30.688965,76.642943,9778107903,No,Low
+358,Royal Dental Clinic,Dental Clinic,4.1,1150,Shop 204,Phase 10,Mohali,Punjab,30.619599,76.767563,9236661132,No,Medium
+359,Golden Academy,Coaching Institute,3.2,390,Shop 31,Sector 71,Mohali,Punjab,30.684271,76.799832,9074803323,Yes,Low
+360,Urban Salon,Salon,3.5,881,Shop 163,Sector 71,Mohali,Punjab,30.662907,76.755266,9244617377,No,Low
+361,Urban Fashion,Clothing Store,4.9,1269,Shop 254,Sector 71,Mohali,Punjab,30.698715,76.78919,9864445173,No,High
+362,Royal Mart,Grocery Store,4.5,1351,Shop 164,Phase 7,Mohali,Punjab,30.676086,76.677755,9350189750,Yes,Low
+363,Royal Dental Clinic,Dental Clinic,4.5,646,Shop 49,Sector 71,Mohali,Punjab,30.617324,76.698505,9271985644,No,High
+364,Singh Dental Clinic,Dental Clinic,4.8,654,Shop 226,Kharar,Mohali,Punjab,30.638533,76.732546,9722367574,Yes,Low
+365,Elite Fitness,Gym,4.0,553,Shop 287,Phase 10,Mohali,Punjab,30.667709,76.69536,9290080232,Yes,Low
+366,Green Hotel,Hotel,3.3,268,Shop 198,Phase 10,Mohali,Punjab,30.664676,76.68021,9313964304,No,Low
+367,Prime Medical Store,Medical Store,3.7,982,Shop 227,Landran,Mohali,Punjab,30.609741,76.640913,9382483629,No,Low
+368,Punjab Hotel,Hotel,3.7,38,Shop 123,Phase 10,Mohali,Punjab,30.622468,76.648693,9037271948,Yes,Low
+369,Urban Cafe,Cafe,4.3,931,Shop 219,Phase 10,Mohali,Punjab,30.750468,76.757799,9519028852,Yes,Low
+370,Punjab Cafe,Cafe,3.4,591,Shop 294,Phase 7,Mohali,Punjab,30.635096,76.755025,9562049494,No,Low
+371,Singh Dhaba,Restaurant,3.5,1298,Shop 150,Sector 71,Mohali,Punjab,30.627158,76.732026,9636912413,No,Low
+372,Prime Mart,Grocery Store,4.3,534,Shop 54,Airport Road,Mohali,Punjab,30.709509,76.684048,9012733095,No,Medium
+373,Green PG,PG/Hostel,4.0,717,Shop 81,Zirakpur,Mohali,Punjab,30.640904,76.679658,9239777546,Yes,Low
+374,Modern Bakery,Bakery,3.3,912,Shop 36,Sector 71,Mohali,Punjab,30.639415,76.693537,9317877031,No,Low
+375,Modern Dental Clinic,Dental Clinic,4.9,1071,Shop 198,Phase 10,Mohali,Punjab,30.671073,76.680951,9569231449,No,High
+376,Modern Salon,Salon,4.4,9,Shop 131,Zirakpur,Mohali,Punjab,30.733143,76.710948,9510238548,No,Medium
+377,Green Fitness,Gym,3.5,1470,Shop 297,Landran,Mohali,Punjab,30.665465,76.766401,9694395670,No,Low
+378,Royal Medical Store,Medical Store,3.6,1484,Shop 242,Zirakpur,Mohali,Punjab,30.687997,76.666931,9266534880,No,Low
+379,Urban PG,PG/Hostel,4.7,180,Shop 217,Sector 71,Mohali,Punjab,30.633983,76.667945,9981901705,No,High
+380,Royal Cafe,Cafe,3.2,917,Shop 218,Phase 7,Mohali,Punjab,30.71113,76.773442,9298009799,Yes,Low
+381,City Cafe,Cafe,3.3,393,Shop 97,Phase 7,Mohali,Punjab,30.743516,76.663402,9190732462,No,Low
+382,Golden Bakery,Bakery,3.3,481,Shop 238,Zirakpur,Mohali,Punjab,30.671886,76.72201,9354998590,No,Low
+383,Elite Dental Clinic,Dental Clinic,4.6,565,Shop 267,Landran,Mohali,Punjab,30.633974,76.770476,9725834709,Yes,Low
+384,Golden Cafe,Cafe,4.7,48,Shop 169,Sector 71,Mohali,Punjab,30.730307,76.798349,9666568295,Yes,Low
+385,Urban Fitness,Gym,4.5,1190,Shop 123,Zirakpur,Mohali,Punjab,30.711669,76.779381,9182383286,No,High
+386,Punjab Electronics,Electronics Shop,4.8,750,Shop 223,Kharar,Mohali,Punjab,30.754136,76.721762,9055736026,No,High
+387,Urban Hotel,Hotel,4.4,541,Shop 289,Phase 7,Mohali,Punjab,30.64136,76.792599,9235582591,Yes,Low
+388,Modern Bakery,Bakery,4.7,311,Shop 285,Kharar,Mohali,Punjab,30.64995,76.732947,9142141799,No,High
+389,Elite Fashion,Clothing Store,3.8,1311,Shop 203,Landran,Mohali,Punjab,30.666279,76.694154,9960832301,Yes,Low
+390,Elite Bakery,Bakery,4.8,691,Shop 147,Sector 70,Mohali,Punjab,30.733619,76.721481,9256277009,Yes,Low
+391,City Hotel,Hotel,4.4,147,Shop 53,Phase 7,Mohali,Punjab,30.747719,76.659895,9633824024,Yes,Low
+392,Elite Medical Store,Medical Store,4.0,281,Shop 210,Landran,Mohali,Punjab,30.644885,76.797299,9277235101,Yes,Low
+393,Singh Hotel,Hotel,3.6,1405,Shop 147,Landran,Mohali,Punjab,30.629143,76.787589,9621078335,No,Low
+394,Punjab Fitness,Gym,4.0,867,Shop 148,Landran,Mohali,Punjab,30.669898,76.667254,9029729561,No,Medium
+395,Green Dhaba,Restaurant,4.7,336,Shop 253,Zirakpur,Mohali,Punjab,30.688848,76.723088,9894231391,No,High
+396,Golden Salon,Salon,4.2,1152,Shop 90,Airport Road,Mohali,Punjab,30.614702,76.758863,9967187888,Yes,Low
+397,Prime Dhaba,Restaurant,4.5,1403,Shop 221,Airport Road,Mohali,Punjab,30.702023,76.742766,9420915083,No,High
+398,Elite Fashion,Clothing Store,4.9,605,Shop 298,Phase 7,Mohali,Punjab,30.630568,76.707683,9616763858,Yes,Low
+399,Prime Medical Store,Medical Store,3.4,1475,Shop 247,Phase 10,Mohali,Punjab,30.625219,76.680452,9257990738,No,Low
+400,Royal Salon,Salon,4.0,479,Shop 17,Sector 70,Mohali,Punjab,30.652734,76.654015,9897910107,Yes,Low
+401,Singh Fashion,Clothing Store,3.6,342,Shop 192,Sector 70,Mohali,Punjab,30.758774,76.667136,9968049636,No,Low
+402,City Cafe,Cafe,3.8,167,Shop 143,Phase 10,Mohali,Punjab,30.633111,76.747143,9113229824,No,Low
+403,Punjab Salon,Salon,4.0,132,Shop 37,Phase 10,Mohali,Punjab,30.641293,76.647738,9536841983,Yes,Low
+404,Elite Cafe,Cafe,4.8,314,Shop 104,Sector 71,Mohali,Punjab,30.609191,76.733188,9880458230,No,High
+405,Golden Salon,Salon,4.8,546,Shop 123,Airport Road,Mohali,Punjab,30.73257,76.663892,9114448828,No,High
+406,Modern Fashion,Clothing Store,3.6,522,Shop 220,Kharar,Mohali,Punjab,30.687164,76.779811,9248632872,Yes,Low
+407,Prime Fitness,Gym,4.7,952,Shop 213,Kharar,Mohali,Punjab,30.646623,76.700403,9287859448,Yes,Low
+408,Singh Hotel,Hotel,3.7,1089,Shop 109,Phase 10,Mohali,Punjab,30.726341,76.677241,9311406095,No,Low
+409,Urban Dental Clinic,Dental Clinic,3.3,505,Shop 156,Kharar,Mohali,Punjab,30.67029,76.769575,9410310482,No,Low
+410,Elite Dental Clinic,Dental Clinic,3.2,1369,Shop 83,Sector 70,Mohali,Punjab,30.710761,76.659596,9813869544,No,Low
+411,Urban Hotel,Hotel,3.6,127,Shop 270,Kharar,Mohali,Punjab,30.642976,76.768516,9058136372,No,Low
+412,Urban Mart,Grocery Store,4.7,1305,Shop 187,Sector 71,Mohali,Punjab,30.628189,76.784048,9569557353,No,High
+413,Royal Academy,Coaching Institute,4.7,1303,Shop 61,Phase 10,Mohali,Punjab,30.703403,76.649558,9109164647,No,High
+414,Golden Electronics,Electronics Shop,3.4,475,Shop 104,Sector 70,Mohali,Punjab,30.73432,76.674981,9172521514,No,Low
+415,Singh Dental Clinic,Dental Clinic,4.1,1061,Shop 122,Kharar,Mohali,Punjab,30.75136,76.771443,9204101375,No,Medium
+416,City Hotel,Hotel,3.7,792,Shop 18,Airport Road,Mohali,Punjab,30.720231,76.753824,9021679311,Yes,Low
+417,City Fashion,Clothing Store,4.7,1235,Shop 46,Airport Road,Mohali,Punjab,30.670859,76.649139,9824348042,No,High
+418,Royal Salon,Salon,3.9,212,Shop 195,Landran,Mohali,Punjab,30.652225,76.656671,9997649420,No,Low
+419,Singh Hotel,Hotel,3.5,1062,Shop 90,Phase 7,Mohali,Punjab,30.665841,76.76079,9423676764,No,Low
+420,Elite Dental Clinic,Dental Clinic,3.4,957,Shop 56,Phase 7,Mohali,Punjab,30.714716,76.782068,9240147601,No,Low
+421,Prime Electronics,Electronics Shop,3.5,969,Shop 27,Zirakpur,Mohali,Punjab,30.614946,76.677748,9621315297,No,Low
+422,Elite Fitness,Gym,3.7,568,Shop 57,Phase 10,Mohali,Punjab,30.707753,76.683465,9625862992,Yes,Low
+423,Elite Electronics,Electronics Shop,4.5,175,Shop 75,Kharar,Mohali,Punjab,30.616728,76.715322,9039645497,No,High
+424,City Fashion,Clothing Store,4.8,50,Shop 2,Airport Road,Mohali,Punjab,30.603005,76.775004,9932417470,No,High
+425,Urban Bakery,Bakery,4.2,164,Shop 166,Phase 7,Mohali,Punjab,30.738277,76.758189,9941289679,Yes,Low
+426,Urban Fashion,Clothing Store,4.7,1123,Shop 196,Sector 71,Mohali,Punjab,30.620611,76.746797,9664310287,No,High
+427,Singh Dhaba,Restaurant,4.9,1117,Shop 188,Phase 10,Mohali,Punjab,30.666209,76.763799,9436542826,Yes,Low
+428,Modern Bakery,Bakery,3.4,178,Shop 38,Phase 10,Mohali,Punjab,30.7548,76.727791,9676924243,No,Low
+429,Golden Cafe,Cafe,3.9,972,Shop 146,Airport Road,Mohali,Punjab,30.606117,76.66684,9509282388,No,Low
+430,City Electronics,Electronics Shop,4.0,412,Shop 174,Kharar,Mohali,Punjab,30.649043,76.670861,9731099178,Yes,Low
+431,Modern PG,PG/Hostel,3.2,208,Shop 45,Phase 7,Mohali,Punjab,30.73445,76.687237,9153716055,No,Low
+432,Singh Hotel,Hotel,3.6,410,Shop 18,Phase 7,Mohali,Punjab,30.71701,76.782521,9341948224,Yes,Low
+433,Prime Hotel,Hotel,4.2,159,Shop 224,Phase 10,Mohali,Punjab,30.674989,76.707085,9943582710,No,Medium
+434,Golden Hotel,Hotel,3.2,1399,Shop 32,Sector 70,Mohali,Punjab,30.677862,76.792289,9956306470,No,Low
+435,Singh Dhaba,Restaurant,4.0,1234,Shop 234,Zirakpur,Mohali,Punjab,30.674689,76.689454,9043455175,Yes,Low
+436,Modern Electronics,Electronics Shop,4.8,950,Shop 20,Zirakpur,Mohali,Punjab,30.650408,76.774674,9853507308,Yes,Low
+437,Singh Electronics,Electronics Shop,3.9,1423,Shop 109,Sector 71,Mohali,Punjab,30.632293,76.790623,9632885571,No,Low
+438,Singh PG,PG/Hostel,4.2,393,Shop 144,Kharar,Mohali,Punjab,30.649144,76.761912,9272031428,Yes,Low
+439,Green Fashion,Clothing Store,4.5,831,Shop 140,Sector 71,Mohali,Punjab,30.631662,76.779938,9269928208,No,High
+440,City Cafe,Cafe,4.7,528,Shop 3,Kharar,Mohali,Punjab,30.737503,76.776127,9380253789,Yes,Low
+441,Singh Fitness,Gym,3.6,1400,Shop 50,Sector 70,Mohali,Punjab,30.675057,76.723924,9599514403,No,Low
+442,Modern Bakery,Bakery,4.8,436,Shop 95,Kharar,Mohali,Punjab,30.694579,76.713769,9901249101,Yes,Low
+443,Modern Salon,Salon,4.7,1037,Shop 179,Zirakpur,Mohali,Punjab,30.69761,76.676035,9229595727,Yes,Low
+444,Prime Salon,Salon,4.1,896,Shop 102,Phase 10,Mohali,Punjab,30.707317,76.676187,9601513699,No,Medium
+445,Elite Dental Clinic,Dental Clinic,4.9,419,Shop 239,Kharar,Mohali,Punjab,30.688679,76.64598,9964696071,Yes,Low
+446,Singh Cafe,Cafe,3.7,378,Shop 74,Zirakpur,Mohali,Punjab,30.615353,76.706944,9088567340,No,Low
+447,City Medical Store,Medical Store,4.1,450,Shop 254,Sector 70,Mohali,Punjab,30.722096,76.68573,9530027030,No,Medium
+448,Green Dhaba,Restaurant,3.3,692,Shop 54,Zirakpur,Mohali,Punjab,30.709034,76.645535,9958514956,No,Low
+449,Royal PG,PG/Hostel,4.6,827,Shop 257,Landran,Mohali,Punjab,30.740284,76.64722,9424030478,No,High
+450,Urban Electronics,Electronics Shop,3.8,779,Shop 48,Zirakpur,Mohali,Punjab,30.721411,76.662664,9583377479,Yes,Low
+451,City Hotel,Hotel,3.9,865,Shop 256,Sector 71,Mohali,Punjab,30.693131,76.745233,9813041270,No,Low
+452,Royal Dhaba,Restaurant,4.1,887,Shop 265,Phase 10,Mohali,Punjab,30.713039,76.718613,9224171810,No,Medium
+453,Modern Medical Store,Medical Store,4.7,126,Shop 285,Sector 71,Mohali,Punjab,30.698757,76.747533,9620852028,No,High
+454,Royal Salon,Salon,4.5,682,Shop 132,Landran,Mohali,Punjab,30.69023,76.664736,9407414710,No,High
+455,Elite Electronics,Electronics Shop,3.4,1134,Shop 247,Phase 7,Mohali,Punjab,30.717501,76.688559,9090567338,No,Low
+456,Elite Dental Clinic,Dental Clinic,3.6,943,Shop 139,Airport Road,Mohali,Punjab,30.720575,76.775731,9752293506,No,Low
+457,Punjab Dhaba,Restaurant,3.8,554,Shop 275,Kharar,Mohali,Punjab,30.653277,76.791605,9447963011,Yes,Low
+458,Singh Fitness,Gym,3.9,782,Shop 211,Kharar,Mohali,Punjab,30.714318,76.766444,9542626844,Yes,Low
+459,Royal Hotel,Hotel,3.6,708,Shop 208,Phase 10,Mohali,Punjab,30.694955,76.670378,9736657022,No,Low
+460,Prime Salon,Salon,4.6,1156,Shop 38,Phase 10,Mohali,Punjab,30.625236,76.729993,9020803915,No,High
+461,Punjab Academy,Coaching Institute,3.5,1486,Shop 256,Zirakpur,Mohali,Punjab,30.680332,76.799947,9561052693,Yes,Low
+462,Singh PG,PG/Hostel,3.5,797,Shop 157,Airport Road,Mohali,Punjab,30.749293,76.666997,9314280665,Yes,Low
+463,Elite Dhaba,Restaurant,4.0,989,Shop 209,Airport Road,Mohali,Punjab,30.687836,76.742737,9336684300,No,Medium
+464,City Dhaba,Restaurant,3.9,1426,Shop 106,Zirakpur,Mohali,Punjab,30.708976,76.68673,9575493841,No,Low
+465,Elite Cafe,Cafe,4.3,1293,Shop 6,Zirakpur,Mohali,Punjab,30.678048,76.711141,9238003700,Yes,Low
+466,Modern Cafe,Cafe,3.2,459,Shop 146,Sector 71,Mohali,Punjab,30.632269,76.738896,9552467905,Yes,Low
+467,Prime Hotel,Hotel,3.4,228,Shop 266,Landran,Mohali,Punjab,30.742921,76.678038,9770620290,No,Low
+468,Singh Salon,Salon,3.5,644,Shop 244,Zirakpur,Mohali,Punjab,30.630684,76.682156,9194816539,No,Low
+469,Golden Fashion,Clothing Store,4.2,1017,Shop 291,Sector 71,Mohali,Punjab,30.670254,76.68833,9588475827,No,Medium
+470,Royal Dental Clinic,Dental Clinic,4.2,192,Shop 299,Sector 70,Mohali,Punjab,30.753011,76.708689,9566479821,No,Medium
+471,Punjab Mart,Grocery Store,4.4,971,Shop 278,Sector 70,Mohali,Punjab,30.705179,76.64888,9324160222,No,Medium
+472,Prime PG,PG/Hostel,4.0,1171,Shop 211,Phase 10,Mohali,Punjab,30.603429,76.720526,9634772473,Yes,Low
+473,Royal PG,PG/Hostel,4.4,84,Shop 75,Phase 10,Mohali,Punjab,30.668297,76.706071,9365212772,No,Medium
+474,Punjab Cafe,Cafe,4.2,388,Shop 213,Phase 7,Mohali,Punjab,30.714643,76.697224,9933355727,Yes,Low
+475,Singh Dental Clinic,Dental Clinic,4.0,1260,Shop 55,Sector 70,Mohali,Punjab,30.684827,76.780752,9683228046,No,Medium
+476,Prime Medical Store,Medical Store,3.7,230,Shop 78,Zirakpur,Mohali,Punjab,30.701189,76.726181,9869646483,No,Low
+477,Punjab Mart,Grocery Store,3.9,1262,Shop 54,Landran,Mohali,Punjab,30.755241,76.747284,9428359028,No,Low
+478,Punjab Fitness,Gym,3.4,1483,Shop 230,Sector 70,Mohali,Punjab,30.642834,76.735653,9104136823,No,Low
+479,Punjab Medical Store,Medical Store,3.8,148,Shop 170,Sector 70,Mohali,Punjab,30.72623,76.768017,9509372918,Yes,Low
+480,Singh Academy,Coaching Institute,4.2,1496,Shop 120,Sector 71,Mohali,Punjab,30.632106,76.665088,9655903014,No,Medium
+481,Green Dhaba,Restaurant,4.8,1355,Shop 84,Zirakpur,Mohali,Punjab,30.657319,76.693238,9232232916,No,High
+482,Prime Electronics,Electronics Shop,4.2,146,Shop 154,Landran,Mohali,Punjab,30.728599,76.721031,9634498407,No,Medium
+483,Prime Cafe,Cafe,3.5,130,Shop 180,Airport Road,Mohali,Punjab,30.697937,76.644262,9299788310,No,Low
+484,Green Academy,Coaching Institute,4.3,668,Shop 2,Sector 70,Mohali,Punjab,30.629382,76.751722,9450165384,No,Medium
+485,Elite Dental Clinic,Dental Clinic,3.4,907,Shop 21,Phase 10,Mohali,Punjab,30.748798,76.665882,9672934866,Yes,Low
+486,Modern Bakery,Bakery,3.9,138,Shop 148,Sector 71,Mohali,Punjab,30.708253,76.673014,9448514050,No,Low
+487,City Salon,Salon,3.5,808,Shop 262,Landran,Mohali,Punjab,30.625415,76.656472,9300247671,No,Low
+488,Modern Hotel,Hotel,4.6,1418,Shop 254,Airport Road,Mohali,Punjab,30.695201,76.769012,9141048850,No,High
+489,Punjab Medical Store,Medical Store,4.9,768,Shop 256,Landran,Mohali,Punjab,30.687449,76.798066,9017904544,No,High
+490,Green Electronics,Electronics Shop,3.8,1473,Shop 21,Sector 71,Mohali,Punjab,30.637783,76.65582,9532172069,No,Low
+491,Urban Fitness,Gym,3.6,1406,Shop 185,Phase 7,Mohali,Punjab,30.61647,76.648264,9584929147,Yes,Low
+492,City PG,PG/Hostel,3.6,1485,Shop 246,Phase 7,Mohali,Punjab,30.688913,76.696935,9936941999,No,Low
+493,Elite Cafe,Cafe,3.6,1338,Shop 59,Kharar,Mohali,Punjab,30.635746,76.703641,9435916397,Yes,Low
+494,Punjab Academy,Coaching Institute,3.8,1270,Shop 117,Phase 7,Mohali,Punjab,30.667347,76.679006,9060782824,No,Low
+495,Royal Academy,Coaching Institute,4.1,33,Shop 275,Phase 7,Mohali,Punjab,30.649675,76.702371,9155606667,No,Medium
+496,Green Medical Store,Medical Store,3.8,82,Shop 138,Airport Road,Mohali,Punjab,30.710934,76.717554,9764635342,No,Low
+497,City Hotel,Hotel,4.1,1147,Shop 139,Phase 7,Mohali,Punjab,30.665628,76.767186,9819103128,No,Medium
+498,Singh Salon,Salon,4.8,854,Shop 183,Airport Road,Mohali,Punjab,30.757134,76.674482,9959326185,Yes,Low
+499,Modern Salon,Salon,4.0,612,Shop 241,Sector 71,Mohali,Punjab,30.661187,76.727853,9241963560,No,Medium
+500,Prime Fashion,Clothing Store,3.6,553,Shop 255,Landran,Mohali,Punjab,30.724964,76.766794,9490259675,No,Low
+501,Golden Electronics,Electronics Shop,4.2,756,Shop 68,Sector 71,Mohali,Punjab,30.686265,76.680271,9600322761,No,Medium
+502,Elite Hotel,Hotel,3.7,277,Shop 10,Zirakpur,Mohali,Punjab,30.641562,76.660698,9376463110,No,Low
+503,Royal Mart,Grocery Store,4.9,1042,Shop 50,Sector 70,Mohali,Punjab,30.62076,76.789322,9753179330,Yes,Low
+504,Green Dental Clinic,Dental Clinic,3.8,229,Shop 213,Kharar,Mohali,Punjab,30.687573,76.665527,9233177158,No,Low
+505,Elite Dental Clinic,Dental Clinic,3.9,776,Shop 73,Kharar,Mohali,Punjab,30.707892,76.654443,9059359281,No,Low
+506,Modern Dhaba,Restaurant,4.3,1258,Shop 98,Landran,Mohali,Punjab,30.671418,76.667323,9486699978,No,Medium
+507,Punjab Cafe,Cafe,4.3,755,Shop 193,Phase 7,Mohali,Punjab,30.672432,76.705337,9241280680,No,Medium
+508,Green PG,PG/Hostel,4.8,1427,Shop 216,Phase 7,Mohali,Punjab,30.751601,76.672387,9710744621,No,High
+509,Green Academy,Coaching Institute,3.2,60,Shop 295,Phase 10,Mohali,Punjab,30.73174,76.719851,9930778129,Yes,Low
+510,Elite Electronics,Electronics Shop,4.4,906,Shop 281,Kharar,Mohali,Punjab,30.606279,76.785158,9365802181,No,Medium
+511,Singh Medical Store,Medical Store,3.5,582,Shop 235,Landran,Mohali,Punjab,30.616232,76.784917,9530741863,No,Low
+512,Modern Hotel,Hotel,4.0,1183,Shop 177,Landran,Mohali,Punjab,30.68879,76.784452,9005268024,Yes,Low
+513,Singh Academy,Coaching Institute,4.8,952,Shop 82,Phase 10,Mohali,Punjab,30.668175,76.751589,9165299093,No,High
+514,Prime Salon,Salon,3.8,819,Shop 161,Airport Road,Mohali,Punjab,30.751422,76.768505,9816736111,Yes,Low
+515,Prime Dental Clinic,Dental Clinic,4.4,217,Shop 18,Kharar,Mohali,Punjab,30.747659,76.771413,9515872543,No,Medium
+516,Golden Salon,Salon,4.3,1191,Shop 252,Sector 70,Mohali,Punjab,30.748267,76.698601,9240261231,No,Medium
+517,Urban Fashion,Clothing Store,4.8,1393,Shop 256,Kharar,Mohali,Punjab,30.614281,76.64895,9303517484,No,High
+518,City Fitness,Gym,3.7,328,Shop 170,Sector 71,Mohali,Punjab,30.672682,76.686108,9896579125,Yes,Low
+519,Urban Academy,Coaching Institute,3.6,1303,Shop 34,Kharar,Mohali,Punjab,30.742647,76.674111,9081148114,Yes,Low
+520,Modern Bakery,Bakery,4.9,494,Shop 229,Kharar,Mohali,Punjab,30.636379,76.768891,9676688674,Yes,Low
+521,Punjab Fitness,Gym,4.6,666,Shop 295,Kharar,Mohali,Punjab,30.684763,76.684978,9943142896,No,High
+522,Modern Dental Clinic,Dental Clinic,4.6,902,Shop 76,Phase 10,Mohali,Punjab,30.635352,76.706296,9087193419,No,High
+523,Singh Fashion,Clothing Store,3.2,284,Shop 257,Sector 70,Mohali,Punjab,30.732878,76.649664,9322992829,No,Low
+524,Singh Salon,Salon,4.5,706,Shop 154,Sector 71,Mohali,Punjab,30.709334,76.641695,9357196986,Yes,Low
+525,Modern Salon,Salon,3.9,377,Shop 159,Phase 7,Mohali,Punjab,30.681406,76.66723,9090999769,Yes,Low
+526,Singh Cafe,Cafe,4.5,297,Shop 133,Kharar,Mohali,Punjab,30.608975,76.78318,9810267718,Yes,Low
+527,Punjab Mart,Grocery Store,3.5,110,Shop 60,Airport Road,Mohali,Punjab,30.728635,76.764343,9110962504,Yes,Low
+528,Singh Dental Clinic,Dental Clinic,4.1,1292,Shop 224,Sector 70,Mohali,Punjab,30.627794,76.734377,9940166465,No,Medium
+529,Green Electronics,Electronics Shop,4.0,1294,Shop 26,Phase 10,Mohali,Punjab,30.707473,76.710063,9159811523,No,Medium
+530,Singh Dhaba,Restaurant,4.5,400,Shop 199,Landran,Mohali,Punjab,30.686556,76.699125,9038528209,No,High
+531,Golden Cafe,Cafe,4.4,132,Shop 9,Phase 7,Mohali,Punjab,30.646237,76.721298,9278744883,No,Medium
+532,Urban Dhaba,Restaurant,5.0,1306,Shop 146,Kharar,Mohali,Punjab,30.663778,76.690232,9988967958,Yes,Low
+533,Singh Salon,Salon,3.6,469,Shop 186,Sector 71,Mohali,Punjab,30.677366,76.794669,9662683743,No,Low
+534,Golden Fitness,Gym,4.3,212,Shop 201,Phase 10,Mohali,Punjab,30.662463,76.761289,9051971126,No,Medium
+535,Singh Fashion,Clothing Store,3.8,435,Shop 9,Sector 71,Mohali,Punjab,30.643425,76.663871,9275490560,No,Low
+536,Prime Salon,Salon,4.1,1070,Shop 211,Zirakpur,Mohali,Punjab,30.73067,76.799654,9192587556,Yes,Low
+537,Modern Fitness,Gym,3.5,1093,Shop 236,Zirakpur,Mohali,Punjab,30.722058,76.700311,9794482902,No,Low
+538,Punjab Medical Store,Medical Store,3.7,1103,Shop 126,Zirakpur,Mohali,Punjab,30.649816,76.77683,9263736633,Yes,Low
+539,City Dental Clinic,Dental Clinic,4.3,40,Shop 200,Kharar,Mohali,Punjab,30.724981,76.714717,9038068290,Yes,Low
+540,Prime Electronics,Electronics Shop,4.8,520,Shop 212,Airport Road,Mohali,Punjab,30.731587,76.769939,9429744067,No,High
+541,Prime Fashion,Clothing Store,3.3,129,Shop 117,Phase 7,Mohali,Punjab,30.730786,76.744225,9721155104,Yes,Low
+542,Prime Medical Store,Medical Store,3.8,97,Shop 38,Landran,Mohali,Punjab,30.621082,76.793901,9543570614,No,Low
+543,Prime Fitness,Gym,3.9,399,Shop 174,Landran,Mohali,Punjab,30.67867,76.786499,9740556716,Yes,Low
+544,Urban Electronics,Electronics Shop,4.2,764,Shop 65,Sector 71,Mohali,Punjab,30.759859,76.672507,9671455710,No,Medium
+545,Prime Medical Store,Medical Store,3.2,1480,Shop 142,Sector 70,Mohali,Punjab,30.631293,76.750998,9213294696,Yes,Low
+546,Urban Salon,Salon,3.7,1045,Shop 11,Zirakpur,Mohali,Punjab,30.633038,76.641326,9873967507,Yes,Low
+547,Royal Dhaba,Restaurant,4.4,370,Shop 293,Kharar,Mohali,Punjab,30.611674,76.704342,9983759642,No,Medium
+548,Elite Bakery,Bakery,4.3,599,Shop 98,Zirakpur,Mohali,Punjab,30.699985,76.649714,9494417584,No,Medium
+549,Golden PG,PG/Hostel,3.4,1205,Shop 128,Sector 71,Mohali,Punjab,30.711814,76.737094,9408068711,No,Low
+550,Modern Academy,Coaching Institute,4.1,903,Shop 85,Kharar,Mohali,Punjab,30.699085,76.709718,9739338588,No,Medium
+551,Punjab Fitness,Gym,4.3,720,Shop 286,Phase 7,Mohali,Punjab,30.660223,76.781132,9463485876,No,Medium
+552,Modern Hotel,Hotel,4.4,658,Shop 188,Kharar,Mohali,Punjab,30.673873,76.799849,9600377370,No,Medium
+553,Green Medical Store,Medical Store,4.7,706,Shop 204,Zirakpur,Mohali,Punjab,30.729851,76.675096,9858714074,Yes,Low
+554,Urban Mart,Grocery Store,3.6,830,Shop 108,Airport Road,Mohali,Punjab,30.753234,76.725631,9908468050,Yes,Low
+555,Golden Dhaba,Restaurant,4.3,479,Shop 239,Sector 70,Mohali,Punjab,30.614677,76.697297,9784597013,Yes,Low
+556,Prime Electronics,Electronics Shop,4.5,315,Shop 115,Sector 71,Mohali,Punjab,30.61625,76.703998,9031777525,No,High
+557,Punjab Medical Store,Medical Store,4.0,1149,Shop 274,Airport Road,Mohali,Punjab,30.691183,76.708637,9500270747,Yes,Low
+558,Elite Mart,Grocery Store,3.9,1473,Shop 48,Phase 10,Mohali,Punjab,30.701322,76.783768,9560250542,No,Low
+559,City Fitness,Gym,4.9,912,Shop 256,Zirakpur,Mohali,Punjab,30.708769,76.795712,9977385577,Yes,Low
+560,Urban Bakery,Bakery,3.7,625,Shop 242,Phase 10,Mohali,Punjab,30.714817,76.70913,9232730171,No,Low
+561,Green Fitness,Gym,3.6,774,Shop 280,Sector 71,Mohali,Punjab,30.736546,76.670597,9600225268,No,Low
+562,Golden Academy,Coaching Institute,3.8,1363,Shop 156,Airport Road,Mohali,Punjab,30.635112,76.727838,9599511674,No,Low
+563,Punjab Cafe,Cafe,3.6,807,Shop 40,Sector 71,Mohali,Punjab,30.672616,76.776905,9822266840,No,Low
+564,Urban Medical Store,Medical Store,3.7,569,Shop 125,Landran,Mohali,Punjab,30.611623,76.733783,9878013087,No,Low
+565,Singh PG,PG/Hostel,3.3,1428,Shop 238,Kharar,Mohali,Punjab,30.640752,76.675338,9311864998,No,Low
+566,Green Hotel,Hotel,3.3,964,Shop 288,Zirakpur,Mohali,Punjab,30.636412,76.749141,9244921040,No,Low
+567,Golden Fashion,Clothing Store,4.0,1360,Shop 48,Sector 70,Mohali,Punjab,30.703929,76.743893,9479918798,No,Medium
+568,Prime Bakery,Bakery,4.7,42,Shop 36,Airport Road,Mohali,Punjab,30.65431,76.727528,9034044763,No,High
+569,Punjab Mart,Grocery Store,4.9,167,Shop 40,Airport Road,Mohali,Punjab,30.60098,76.721312,9633920173,No,High
+570,Modern Bakery,Bakery,4.7,870,Shop 123,Sector 70,Mohali,Punjab,30.638929,76.783804,9892759269,Yes,Low
+571,Golden Hotel,Hotel,4.6,492,Shop 42,Landran,Mohali,Punjab,30.634852,76.714183,9236521613,Yes,Low
+572,Elite Mart,Grocery Store,3.5,1064,Shop 189,Airport Road,Mohali,Punjab,30.691599,76.660894,9753090022,No,Low
+573,Royal Cafe,Cafe,4.9,1091,Shop 12,Zirakpur,Mohali,Punjab,30.642462,76.711313,9871763504,Yes,Low
+574,Golden Mart,Grocery Store,3.6,1052,Shop 289,Kharar,Mohali,Punjab,30.632351,76.649787,9556867542,Yes,Low
+575,Punjab Salon,Salon,4.6,1288,Shop 168,Phase 10,Mohali,Punjab,30.602272,76.772144,9869823860,Yes,Low
+576,City Medical Store,Medical Store,4.7,1338,Shop 205,Zirakpur,Mohali,Punjab,30.612731,76.683891,9436116600,No,High
+577,Elite Fitness,Gym,3.5,695,Shop 259,Kharar,Mohali,Punjab,30.611796,76.685332,9080293499,No,Low
+578,Elite Medical Store,Medical Store,4.4,1419,Shop 66,Phase 10,Mohali,Punjab,30.743575,76.675505,9268471926,Yes,Low
+579,Modern Dental Clinic,Dental Clinic,4.4,432,Shop 73,Phase 10,Mohali,Punjab,30.674749,76.669308,9460199496,No,Medium
+580,Urban Fashion,Clothing Store,4.6,1476,Shop 142,Sector 70,Mohali,Punjab,30.659204,76.787413,9947748901,Yes,Low
+581,Singh Dhaba,Restaurant,3.7,416,Shop 109,Zirakpur,Mohali,Punjab,30.612554,76.721388,9656261834,No,Low
+582,City Bakery,Bakery,3.6,1478,Shop 229,Zirakpur,Mohali,Punjab,30.756331,76.75074,9022789258,No,Low
+583,Elite Dhaba,Restaurant,4.7,1448,Shop 88,Sector 70,Mohali,Punjab,30.666277,76.753444,9815169134,No,High
+584,Singh Salon,Salon,4.3,697,Shop 298,Zirakpur,Mohali,Punjab,30.6859,76.667286,9511540678,No,Medium
+585,Singh Electronics,Electronics Shop,4.5,1150,Shop 234,Phase 10,Mohali,Punjab,30.729485,76.713973,9200612415,No,High
+586,Green Mart,Grocery Store,4.0,1240,Shop 269,Airport Road,Mohali,Punjab,30.754491,76.769108,9003230705,No,Medium
+587,Prime Academy,Coaching Institute,3.2,394,Shop 229,Sector 70,Mohali,Punjab,30.674961,76.653147,9562058587,No,Low
+588,City PG,PG/Hostel,3.6,1444,Shop 286,Landran,Mohali,Punjab,30.635972,76.757657,9503416472,No,Low
+589,Prime Cafe,Cafe,4.4,1079,Shop 210,Sector 71,Mohali,Punjab,30.63608,76.735571,9485657986,No,Medium
+590,Prime Academy,Coaching Institute,4.7,815,Shop 62,Landran,Mohali,Punjab,30.675516,76.738994,9727749129,No,High
+591,Golden Medical Store,Medical Store,4.8,1199,Shop 241,Airport Road,Mohali,Punjab,30.659581,76.670975,9036426864,No,High
+592,Green Fashion,Clothing Store,3.4,448,Shop 178,Kharar,Mohali,Punjab,30.669198,76.663863,9950537215,Yes,Low
+593,Punjab Dental Clinic,Dental Clinic,4.6,843,Shop 185,Airport Road,Mohali,Punjab,30.602108,76.738888,9286319694,No,High
+594,Elite Cafe,Cafe,4.4,1166,Shop 50,Landran,Mohali,Punjab,30.736165,76.758149,9972574702,Yes,Low
+595,Punjab Bakery,Bakery,4.0,130,Shop 110,Sector 70,Mohali,Punjab,30.662037,76.683169,9916416323,No,Medium
+596,Green Dental Clinic,Dental Clinic,3.2,1499,Shop 173,Phase 7,Mohali,Punjab,30.738318,76.768447,9432602193,No,Low
+597,Punjab PG,PG/Hostel,4.1,572,Shop 122,Kharar,Mohali,Punjab,30.726244,76.733178,9167225385,No,Medium
+598,Punjab Salon,Salon,3.4,17,Shop 37,Phase 7,Mohali,Punjab,30.699865,76.71401,9757457081,No,Low
+599,Elite PG,PG/Hostel,4.0,83,Shop 180,Phase 10,Mohali,Punjab,30.717098,76.696957,9557081088,No,Medium
+600,Singh Electronics,Electronics Shop,4.2,276,Shop 97,Kharar,Mohali,Punjab,30.715212,76.798165,9702967993,No,Medium
+601,City Salon,Salon,3.6,1478,Shop 80,Phase 7,Mohali,Punjab,30.617978,76.715797,9228401907,Yes,Low
+602,Singh Bakery,Bakery,3.9,838,Shop 130,Sector 71,Mohali,Punjab,30.737591,76.687789,9095578128,Yes,Low
+603,Green Fashion,Clothing Store,4.3,200,Shop 124,Airport Road,Mohali,Punjab,30.73781,76.764505,9999868203,No,Medium
+604,Royal Academy,Coaching Institute,5.0,353,Shop 96,Phase 7,Mohali,Punjab,30.688891,76.68508,9501482972,Yes,Low
+605,Urban Fitness,Gym,3.4,701,Shop 237,Landran,Mohali,Punjab,30.62558,76.799991,9089156505,Yes,Low
+606,Singh Salon,Salon,4.8,904,Shop 5,Phase 7,Mohali,Punjab,30.613475,76.665515,9039429452,No,High
+607,Urban Fashion,Clothing Store,4.3,856,Shop 20,Sector 71,Mohali,Punjab,30.742577,76.681044,9901082271,No,Medium
+608,Urban Dhaba,Restaurant,4.2,1310,Shop 103,Sector 70,Mohali,Punjab,30.678654,76.79733,9438033862,Yes,Low
+609,Royal Electronics,Electronics Shop,4.2,1497,Shop 283,Sector 70,Mohali,Punjab,30.658293,76.721551,9509052756,No,Medium
+610,Punjab Bakery,Bakery,3.6,183,Shop 98,Landran,Mohali,Punjab,30.703903,76.7772,9016959442,No,Low
+611,Golden PG,PG/Hostel,3.5,511,Shop 34,Phase 10,Mohali,Punjab,30.605463,76.69382,9536168902,Yes,Low
+612,Prime Electronics,Electronics Shop,4.6,878,Shop 156,Landran,Mohali,Punjab,30.735582,76.737968,9337409189,No,High
+613,Singh Electronics,Electronics Shop,4.6,1139,Shop 259,Sector 71,Mohali,Punjab,30.726426,76.790522,9713325301,No,High
+614,Singh Fashion,Clothing Store,4.2,869,Shop 244,Kharar,Mohali,Punjab,30.702894,76.780444,9207577481,No,Medium
+615,Prime Mart,Grocery Store,4.3,743,Shop 206,Sector 70,Mohali,Punjab,30.618191,76.717039,9034526428,No,Medium
+616,Modern Medical Store,Medical Store,3.8,526,Shop 58,Phase 10,Mohali,Punjab,30.758421,76.77433,9969099675,Yes,Low
+617,Royal Bakery,Bakery,4.7,459,Shop 283,Sector 70,Mohali,Punjab,30.639111,76.723225,9984021835,Yes,Low
+618,Green Fitness,Gym,4.2,582,Shop 132,Phase 7,Mohali,Punjab,30.706285,76.665181,9826584777,No,Medium
+619,City Mart,Grocery Store,4.7,73,Shop 223,Zirakpur,Mohali,Punjab,30.752897,76.655563,9645700145,No,High
+620,Golden Electronics,Electronics Shop,4.3,1420,Shop 251,Kharar,Mohali,Punjab,30.629709,76.771372,9026637918,No,Medium
+621,Modern Dental Clinic,Dental Clinic,3.4,1461,Shop 113,Phase 10,Mohali,Punjab,30.613375,76.780582,9470183710,No,Low
+622,Prime Dhaba,Restaurant,4.3,479,Shop 254,Zirakpur,Mohali,Punjab,30.618408,76.750413,9842691750,No,Medium
+623,Elite Medical Store,Medical Store,4.9,733,Shop 153,Kharar,Mohali,Punjab,30.721701,76.709019,9496761938,No,High
+624,Prime Fashion,Clothing Store,4.7,241,Shop 107,Sector 71,Mohali,Punjab,30.68042,76.703582,9027583713,No,High
+625,Green Hotel,Hotel,4.7,1421,Shop 125,Sector 70,Mohali,Punjab,30.620286,76.663624,9981217380,Yes,Low
+626,Royal Mart,Grocery Store,4.1,89,Shop 71,Sector 70,Mohali,Punjab,30.726678,76.720709,9137609072,No,Medium
+627,Royal Cafe,Cafe,4.3,993,Shop 289,Landran,Mohali,Punjab,30.622454,76.731053,9212385142,No,Medium
+628,Punjab Fitness,Gym,4.3,1283,Shop 75,Phase 10,Mohali,Punjab,30.726924,76.756524,9416581977,No,Medium
+629,Punjab Mart,Grocery Store,4.3,1375,Shop 16,Sector 70,Mohali,Punjab,30.607205,76.710056,9579268888,No,Medium
+630,Prime Cafe,Cafe,4.8,342,Shop 215,Phase 10,Mohali,Punjab,30.720221,76.728412,9631707916,Yes,Low
+631,Green Salon,Salon,3.3,190,Shop 177,Airport Road,Mohali,Punjab,30.709842,76.735633,9453929756,No,Low
+632,Modern PG,PG/Hostel,4.0,1310,Shop 135,Kharar,Mohali,Punjab,30.733968,76.737737,9661105297,Yes,Low
+633,Royal Dhaba,Restaurant,4.4,1029,Shop 272,Sector 71,Mohali,Punjab,30.739027,76.762057,9102904026,No,Medium
+634,Royal Fitness,Gym,4.1,1166,Shop 65,Zirakpur,Mohali,Punjab,30.624026,76.69359,9636788365,No,Medium
+635,Elite Dental Clinic,Dental Clinic,3.5,791,Shop 204,Sector 71,Mohali,Punjab,30.722013,76.674351,9758061063,No,Low
+636,Punjab Electronics,Electronics Shop,3.5,259,Shop 204,Sector 70,Mohali,Punjab,30.74925,76.799544,9052697490,No,Low
+637,Green Medical Store,Medical Store,3.3,256,Shop 27,Sector 71,Mohali,Punjab,30.758948,76.782126,9493968676,No,Low
+638,Prime Fitness,Gym,5.0,798,Shop 94,Sector 71,Mohali,Punjab,30.636141,76.733476,9877457717,No,High
+639,Elite Mart,Grocery Store,3.7,984,Shop 226,Zirakpur,Mohali,Punjab,30.719624,76.653903,9701462582,No,Low
+640,Golden PG,PG/Hostel,3.3,54,Shop 90,Zirakpur,Mohali,Punjab,30.656938,76.685081,9836261345,No,Low
+641,Singh PG,PG/Hostel,4.0,476,Shop 172,Zirakpur,Mohali,Punjab,30.723862,76.794472,9408015553,No,Medium
+642,Green Bakery,Bakery,3.8,363,Shop 97,Phase 7,Mohali,Punjab,30.722003,76.667683,9169856392,No,Low
+643,Royal Bakery,Bakery,3.2,995,Shop 233,Sector 71,Mohali,Punjab,30.698497,76.650145,9772281224,Yes,Low
+644,Modern PG,PG/Hostel,4.1,635,Shop 56,Landran,Mohali,Punjab,30.629451,76.657349,9155193102,No,Medium
+645,Urban PG,PG/Hostel,3.7,1009,Shop 33,Sector 70,Mohali,Punjab,30.686627,76.656288,9288567231,No,Low
+646,Royal Hotel,Hotel,5.0,769,Shop 174,Sector 70,Mohali,Punjab,30.679059,76.786627,9598643541,No,High
+647,Royal Dental Clinic,Dental Clinic,3.7,1190,Shop 125,Phase 7,Mohali,Punjab,30.635095,76.707434,9912197903,Yes,Low
+648,Urban Fashion,Clothing Store,3.5,609,Shop 138,Airport Road,Mohali,Punjab,30.713042,76.731482,9983885047,Yes,Low
+649,City Electronics,Electronics Shop,3.4,36,Shop 130,Airport Road,Mohali,Punjab,30.726573,76.700401,9487169923,No,Low
+650,Punjab Dental Clinic,Dental Clinic,4.4,674,Shop 293,Sector 71,Mohali,Punjab,30.640852,76.656278,9408636877,No,Medium
+651,Punjab Fitness,Gym,4.7,927,Shop 261,Phase 7,Mohali,Punjab,30.601073,76.678976,9616870742,No,High
+652,Green Dhaba,Restaurant,4.9,969,Shop 190,Airport Road,Mohali,Punjab,30.734793,76.753597,9952070520,No,High
+653,Punjab Dental Clinic,Dental Clinic,3.3,1231,Shop 266,Sector 71,Mohali,Punjab,30.723387,76.660979,9252759942,Yes,Low
+654,Prime Fitness,Gym,3.5,996,Shop 291,Sector 70,Mohali,Punjab,30.743033,76.792558,9450931858,No,Low
+655,Green PG,PG/Hostel,3.6,553,Shop 200,Phase 10,Mohali,Punjab,30.693252,76.652533,9496229640,No,Low
+656,Royal Mart,Grocery Store,4.0,1168,Shop 54,Sector 70,Mohali,Punjab,30.742372,76.650435,9786947979,Yes,Low
+657,Singh PG,PG/Hostel,4.4,539,Shop 95,Sector 71,Mohali,Punjab,30.60803,76.795067,9367497300,Yes,Low
+658,Golden Medical Store,Medical Store,4.0,1078,Shop 71,Phase 10,Mohali,Punjab,30.727391,76.783381,9272408916,No,Medium
+659,City Fitness,Gym,3.8,930,Shop 158,Kharar,Mohali,Punjab,30.630395,76.662066,9852498440,Yes,Low
+660,Modern Cafe,Cafe,3.2,1124,Shop 50,Phase 7,Mohali,Punjab,30.725661,76.783907,9657727690,No,Low
+661,Urban Fitness,Gym,3.3,85,Shop 282,Airport Road,Mohali,Punjab,30.731796,76.763676,9418455778,No,Low
+662,Urban Electronics,Electronics Shop,4.0,823,Shop 53,Phase 10,Mohali,Punjab,30.738034,76.674068,9421316215,No,Medium
+663,Modern PG,PG/Hostel,4.7,1439,Shop 78,Zirakpur,Mohali,Punjab,30.665471,76.662267,9327939205,Yes,Low
+664,Singh Mart,Grocery Store,4.5,1424,Shop 98,Kharar,Mohali,Punjab,30.746421,76.736466,9470209611,No,High
+665,Punjab Dhaba,Restaurant,3.9,157,Shop 70,Landran,Mohali,Punjab,30.744176,76.721325,9532063505,Yes,Low
+666,City Hotel,Hotel,3.9,279,Shop 227,Landran,Mohali,Punjab,30.64717,76.706094,9452612918,No,Low
+667,Urban Fashion,Clothing Store,4.9,60,Shop 16,Zirakpur,Mohali,Punjab,30.735465,76.778521,9782478051,Yes,Low
+668,Elite Cafe,Cafe,4.6,1372,Shop 63,Airport Road,Mohali,Punjab,30.70991,76.790725,9167989319,No,High
+669,Singh Cafe,Cafe,3.7,433,Shop 85,Airport Road,Mohali,Punjab,30.715164,76.65236,9068732271,No,Low
+670,Punjab Academy,Coaching Institute,4.9,1131,Shop 18,Phase 10,Mohali,Punjab,30.622428,76.714496,9908644179,No,High
+671,Urban Medical Store,Medical Store,4.9,558,Shop 54,Kharar,Mohali,Punjab,30.699219,76.646803,9454406064,Yes,Low
+672,City Dental Clinic,Dental Clinic,3.6,349,Shop 3,Landran,Mohali,Punjab,30.615991,76.766239,9021485878,No,Low
+673,Singh Medical Store,Medical Store,3.4,531,Shop 204,Sector 71,Mohali,Punjab,30.622415,76.739795,9839767767,No,Low
+674,Prime Fitness,Gym,3.8,495,Shop 36,Zirakpur,Mohali,Punjab,30.757344,76.735756,9109208401,No,Low
+675,Royal Cafe,Cafe,3.8,465,Shop 102,Zirakpur,Mohali,Punjab,30.743976,76.703793,9826842459,Yes,Low
+676,Singh Cafe,Cafe,4.9,501,Shop 267,Sector 70,Mohali,Punjab,30.747317,76.656536,9843781896,Yes,Low
+677,Punjab Academy,Coaching Institute,3.9,396,Shop 194,Phase 10,Mohali,Punjab,30.642964,76.642426,9870538823,No,Low
+678,Elite Bakery,Bakery,4.6,613,Shop 224,Phase 10,Mohali,Punjab,30.633978,76.795408,9131002545,Yes,Low
+679,Punjab Electronics,Electronics Shop,4.0,364,Shop 175,Airport Road,Mohali,Punjab,30.625831,76.657876,9752513669,No,Medium
+680,Urban Fitness,Gym,4.0,937,Shop 16,Kharar,Mohali,Punjab,30.744351,76.689768,9439048870,Yes,Low
+681,Golden Fitness,Gym,4.2,705,Shop 173,Phase 10,Mohali,Punjab,30.7096,76.651321,9203037755,No,Medium
+682,Punjab Dhaba,Restaurant,4.9,1264,Shop 294,Airport Road,Mohali,Punjab,30.698573,76.769382,9678376179,Yes,Low
+683,Royal Hotel,Hotel,4.4,403,Shop 236,Landran,Mohali,Punjab,30.635651,76.655221,9145888799,No,Medium
+684,Royal Fitness,Gym,5.0,548,Shop 75,Landran,Mohali,Punjab,30.633222,76.654167,9022018109,No,High
+685,Modern Dental Clinic,Dental Clinic,5.0,624,Shop 165,Kharar,Mohali,Punjab,30.711652,76.797262,9400604500,No,High
+686,Urban Dental Clinic,Dental Clinic,4.4,1462,Shop 300,Kharar,Mohali,Punjab,30.69934,76.78496,9319385353,No,Medium
+687,Modern Salon,Salon,3.5,1246,Shop 172,Phase 10,Mohali,Punjab,30.621678,76.737691,9946791976,Yes,Low
+688,Elite Salon,Salon,4.7,755,Shop 287,Landran,Mohali,Punjab,30.695921,76.783085,9248813844,Yes,Low
+689,Singh Hotel,Hotel,4.8,889,Shop 187,Kharar,Mohali,Punjab,30.701295,76.7249,9989846090,No,High
+690,Singh Dhaba,Restaurant,4.4,140,Shop 80,Landran,Mohali,Punjab,30.637973,76.665386,9508116819,No,Medium
+691,Prime Hotel,Hotel,3.7,122,Shop 189,Phase 10,Mohali,Punjab,30.709451,76.708605,9807929981,No,Low
+692,Royal Mart,Grocery Store,3.7,364,Shop 291,Kharar,Mohali,Punjab,30.747354,76.758132,9395789594,No,Low
+693,Singh Academy,Coaching Institute,3.4,18,Shop 177,Phase 10,Mohali,Punjab,30.682565,76.661805,9154506901,No,Low
+694,Royal PG,PG/Hostel,3.2,64,Shop 51,Zirakpur,Mohali,Punjab,30.64508,76.710777,9673685253,Yes,Low
+695,Punjab Fashion,Clothing Store,4.6,637,Shop 116,Phase 10,Mohali,Punjab,30.649086,76.731386,9178855990,Yes,Low
+696,Golden Electronics,Electronics Shop,3.6,1325,Shop 60,Zirakpur,Mohali,Punjab,30.718908,76.758801,9651167689,No,Low
+697,Golden Mart,Grocery Store,3.3,1491,Shop 160,Phase 7,Mohali,Punjab,30.753027,76.670917,9633944383,Yes,Low
+698,Modern PG,PG/Hostel,4.9,540,Shop 23,Zirakpur,Mohali,Punjab,30.672645,76.778335,9627832289,Yes,Low
+699,City Cafe,Cafe,4.6,608,Shop 290,Sector 70,Mohali,Punjab,30.602634,76.788698,9543669555,No,High
+700,Punjab Medical Store,Medical Store,3.3,1462,Shop 250,Kharar,Mohali,Punjab,30.624667,76.692126,9392314860,Yes,Low
+701,Elite Fitness,Gym,3.4,413,Shop 190,Airport Road,Mohali,Punjab,30.657246,76.663524,9695028845,No,Low
+702,Urban Cafe,Cafe,4.9,304,Shop 261,Landran,Mohali,Punjab,30.724341,76.764621,9816446177,No,High
+703,City Medical Store,Medical Store,4.4,633,Shop 240,Zirakpur,Mohali,Punjab,30.611294,76.770554,9326940432,No,Medium
+704,Prime Fashion,Clothing Store,3.4,208,Shop 143,Phase 10,Mohali,Punjab,30.696365,76.795608,9538016854,No,Low
+705,Green Dental Clinic,Dental Clinic,4.0,598,Shop 94,Zirakpur,Mohali,Punjab,30.7366,76.69143,9174684542,Yes,Low
+706,City Salon,Salon,3.3,754,Shop 193,Landran,Mohali,Punjab,30.729325,76.785097,9244078260,No,Low
+707,Modern Fashion,Clothing Store,4.8,85,Shop 213,Zirakpur,Mohali,Punjab,30.755051,76.719853,9622820908,No,High
+708,Prime Medical Store,Medical Store,3.5,534,Shop 276,Zirakpur,Mohali,Punjab,30.600563,76.685175,9074514585,No,Low
+709,Royal Dental Clinic,Dental Clinic,3.2,830,Shop 213,Zirakpur,Mohali,Punjab,30.625424,76.778694,9028548318,No,Low
+710,Urban Medical Store,Medical Store,4.3,1407,Shop 94,Zirakpur,Mohali,Punjab,30.701512,76.723194,9559974895,No,Medium
+711,Punjab Dhaba,Restaurant,3.6,806,Shop 152,Airport Road,Mohali,Punjab,30.671647,76.737386,9563466568,Yes,Low
+712,Modern Mart,Grocery Store,3.4,1494,Shop 266,Sector 70,Mohali,Punjab,30.612995,76.782934,9876937168,Yes,Low
+713,Modern Salon,Salon,5.0,874,Shop 234,Sector 70,Mohali,Punjab,30.721358,76.672109,9514808564,No,High
+714,Royal Mart,Grocery Store,4.0,1208,Shop 210,Phase 10,Mohali,Punjab,30.638558,76.695079,9061984952,No,Medium
+715,Royal Salon,Salon,4.8,182,Shop 62,Kharar,Mohali,Punjab,30.707222,76.676924,9010583245,No,High
+716,Green Electronics,Electronics Shop,4.3,1390,Shop 97,Phase 7,Mohali,Punjab,30.605589,76.761551,9238595760,Yes,Low
+717,Modern Electronics,Electronics Shop,3.5,1177,Shop 276,Kharar,Mohali,Punjab,30.709843,76.793321,9941893499,Yes,Low
+718,Golden Academy,Coaching Institute,4.4,291,Shop 162,Sector 70,Mohali,Punjab,30.61899,76.730759,9642857805,No,Medium
+719,Urban Hotel,Hotel,4.7,1472,Shop 254,Sector 71,Mohali,Punjab,30.752745,76.752753,9133710309,No,High
+720,Modern Academy,Coaching Institute,4.2,1408,Shop 211,Landran,Mohali,Punjab,30.605116,76.685383,9513315628,No,Medium
+721,Royal Dental Clinic,Dental Clinic,4.5,94,Shop 242,Sector 71,Mohali,Punjab,30.739622,76.769647,9925164624,No,High
+722,Urban Cafe,Cafe,4.3,1180,Shop 290,Phase 10,Mohali,Punjab,30.732299,76.668527,9882874430,Yes,Low
+723,Modern Dental Clinic,Dental Clinic,4.7,1084,Shop 187,Phase 10,Mohali,Punjab,30.607116,76.777786,9196510496,No,High
+724,Elite PG,PG/Hostel,4.3,148,Shop 16,Airport Road,Mohali,Punjab,30.749445,76.747272,9846711420,No,Medium
+725,Singh Medical Store,Medical Store,3.8,311,Shop 234,Phase 10,Mohali,Punjab,30.731836,76.787261,9605971156,No,Low
+726,Royal Mart,Grocery Store,3.7,70,Shop 153,Kharar,Mohali,Punjab,30.672793,76.642535,9690744614,No,Low
+727,Urban Dental Clinic,Dental Clinic,4.9,400,Shop 104,Phase 10,Mohali,Punjab,30.695255,76.77118,9998257188,Yes,Low
+728,Golden Fitness,Gym,4.3,1334,Shop 241,Kharar,Mohali,Punjab,30.735093,76.72191,9415761514,No,Medium
+729,Prime Medical Store,Medical Store,4.4,706,Shop 205,Kharar,Mohali,Punjab,30.72345,76.771884,9814570100,Yes,Low
+730,City Academy,Coaching Institute,3.4,1452,Shop 291,Sector 71,Mohali,Punjab,30.689171,76.700927,9153132411,Yes,Low
+731,Prime Electronics,Electronics Shop,3.9,1408,Shop 61,Airport Road,Mohali,Punjab,30.663265,76.737452,9737209907,Yes,Low
+732,Golden Salon,Salon,3.8,75,Shop 82,Phase 10,Mohali,Punjab,30.64766,76.739674,9355081366,Yes,Low
+733,City Electronics,Electronics Shop,4.1,376,Shop 184,Kharar,Mohali,Punjab,30.708861,76.777246,9175659549,No,Medium
+734,Punjab Dental Clinic,Dental Clinic,5.0,1210,Shop 64,Sector 70,Mohali,Punjab,30.726854,76.753471,9195446514,No,High
+735,Punjab Mart,Grocery Store,3.3,985,Shop 59,Phase 10,Mohali,Punjab,30.681147,76.665524,9267265773,Yes,Low
+736,Punjab PG,PG/Hostel,4.5,683,Shop 182,Phase 7,Mohali,Punjab,30.737854,76.759402,9711971025,Yes,Low
+737,Green Electronics,Electronics Shop,4.9,1492,Shop 55,Phase 10,Mohali,Punjab,30.671521,76.773602,9533076970,No,High
+738,Golden Fitness,Gym,3.4,895,Shop 159,Phase 10,Mohali,Punjab,30.702393,76.661283,9016695198,Yes,Low
+739,Prime Fashion,Clothing Store,4.1,1039,Shop 186,Landran,Mohali,Punjab,30.662629,76.773331,9838552547,No,Medium
+740,Green Mart,Grocery Store,4.6,1201,Shop 275,Phase 10,Mohali,Punjab,30.677567,76.656953,9428020798,Yes,Low
+741,City Fashion,Clothing Store,4.5,292,Shop 27,Zirakpur,Mohali,Punjab,30.633279,76.646799,9774801438,Yes,Low
+742,Golden Bakery,Bakery,4.7,1278,Shop 35,Landran,Mohali,Punjab,30.658467,76.702066,9477906408,No,High
+743,Modern Fitness,Gym,3.3,1264,Shop 288,Kharar,Mohali,Punjab,30.720678,76.674198,9776323651,Yes,Low
+744,Prime Mart,Grocery Store,4.1,1102,Shop 227,Kharar,Mohali,Punjab,30.717144,76.763356,9694695505,No,Medium
+745,Singh Salon,Salon,3.9,1179,Shop 99,Zirakpur,Mohali,Punjab,30.637607,76.673736,9441673423,No,Low
+746,Golden Fashion,Clothing Store,4.4,1296,Shop 46,Zirakpur,Mohali,Punjab,30.71416,76.642709,9437855506,Yes,Low
+747,Singh Electronics,Electronics Shop,4.7,874,Shop 152,Landran,Mohali,Punjab,30.745347,76.711894,9344002431,No,High
+748,Prime Medical Store,Medical Store,4.8,1083,Shop 282,Sector 70,Mohali,Punjab,30.664018,76.768063,9300990756,No,High
+749,Elite Fitness,Gym,4.7,1297,Shop 20,Phase 10,Mohali,Punjab,30.718375,76.654145,9770310218,No,High
+750,Urban Medical Store,Medical Store,3.5,1174,Shop 63,Landran,Mohali,Punjab,30.728668,76.683986,9809042561,Yes,Low
+751,Royal PG,PG/Hostel,4.5,23,Shop 227,Kharar,Mohali,Punjab,30.75594,76.724019,9547053978,No,High
+752,Elite Dental Clinic,Dental Clinic,4.7,946,Shop 101,Zirakpur,Mohali,Punjab,30.743483,76.673303,9395887546,No,High
+753,Modern Hotel,Hotel,4.4,651,Shop 107,Phase 7,Mohali,Punjab,30.739686,76.676087,9031294419,Yes,Low
+754,Punjab Academy,Coaching Institute,3.7,321,Shop 294,Phase 7,Mohali,Punjab,30.634855,76.728989,9095730432,Yes,Low
+755,Elite Dhaba,Restaurant,4.8,44,Shop 40,Sector 71,Mohali,Punjab,30.666374,76.674028,9503948400,Yes,Low
+756,Green Hotel,Hotel,3.5,797,Shop 227,Landran,Mohali,Punjab,30.677061,76.776907,9882402952,No,Low
+757,Prime Dental Clinic,Dental Clinic,4.0,1071,Shop 189,Landran,Mohali,Punjab,30.638389,76.660359,9690537331,No,Medium
+758,Singh Hotel,Hotel,4.7,984,Shop 71,Kharar,Mohali,Punjab,30.713553,76.763548,9311392567,No,High
+759,Punjab Academy,Coaching Institute,4.4,683,Shop 118,Airport Road,Mohali,Punjab,30.664495,76.703354,9260946039,No,Medium
+760,Modern Academy,Coaching Institute,5.0,1202,Shop 180,Phase 10,Mohali,Punjab,30.667163,76.790711,9046274087,No,High
+761,Prime Fashion,Clothing Store,3.8,778,Shop 207,Sector 71,Mohali,Punjab,30.698932,76.663908,9484619335,Yes,Low
+762,City Fitness,Gym,4.3,364,Shop 67,Airport Road,Mohali,Punjab,30.70505,76.726629,9967628409,No,Medium
+763,Punjab Dhaba,Restaurant,3.5,1223,Shop 114,Zirakpur,Mohali,Punjab,30.696935,76.645079,9319467767,No,Low
+764,Green Academy,Coaching Institute,4.3,1223,Shop 133,Sector 70,Mohali,Punjab,30.635519,76.747471,9655303042,No,Medium
+765,Prime Medical Store,Medical Store,3.6,539,Shop 286,Sector 71,Mohali,Punjab,30.647635,76.796451,9472461824,Yes,Low
+766,Royal Fashion,Clothing Store,3.4,1371,Shop 63,Phase 7,Mohali,Punjab,30.63516,76.770059,9882085716,Yes,Low
+767,Modern Dental Clinic,Dental Clinic,5.0,299,Shop 222,Sector 71,Mohali,Punjab,30.665385,76.696911,9378595240,No,High
+768,Green PG,PG/Hostel,3.4,598,Shop 250,Phase 10,Mohali,Punjab,30.733344,76.708973,9422002609,Yes,Low
+769,Green Dental Clinic,Dental Clinic,4.0,1421,Shop 45,Airport Road,Mohali,Punjab,30.620436,76.777095,9341358741,No,Medium
+770,Prime Salon,Salon,3.3,1167,Shop 137,Airport Road,Mohali,Punjab,30.72931,76.764273,9081062358,No,Low
+771,Elite Dental Clinic,Dental Clinic,4.5,996,Shop 239,Airport Road,Mohali,Punjab,30.729656,76.690876,9731129272,Yes,Low
+772,Royal Fashion,Clothing Store,3.2,361,Shop 246,Kharar,Mohali,Punjab,30.650464,76.774786,9598893842,Yes,Low
+773,Singh Fashion,Clothing Store,4.8,959,Shop 234,Phase 10,Mohali,Punjab,30.617692,76.696038,9568099231,Yes,Low
+774,City PG,PG/Hostel,4.7,1278,Shop 297,Airport Road,Mohali,Punjab,30.657456,76.753441,9410909254,Yes,Low
+775,Elite Electronics,Electronics Shop,4.3,1240,Shop 98,Landran,Mohali,Punjab,30.73605,76.799972,9316837410,Yes,Low
+776,Golden Medical Store,Medical Store,4.0,1212,Shop 67,Sector 70,Mohali,Punjab,30.61755,76.743794,9750703795,No,Medium
+777,Royal Mart,Grocery Store,3.7,394,Shop 108,Sector 71,Mohali,Punjab,30.726159,76.725727,9299425282,Yes,Low
+778,Green Dental Clinic,Dental Clinic,4.7,1480,Shop 211,Sector 70,Mohali,Punjab,30.759372,76.672591,9923620951,No,High
+779,Prime Cafe,Cafe,4.5,315,Shop 290,Sector 71,Mohali,Punjab,30.742505,76.678809,9539954596,No,High
+780,Punjab Salon,Salon,3.8,1244,Shop 214,Airport Road,Mohali,Punjab,30.738087,76.743111,9577602088,No,Low
+781,Modern Hotel,Hotel,4.2,184,Shop 272,Phase 10,Mohali,Punjab,30.630863,76.795493,9347726955,No,Medium
+782,Modern Salon,Salon,4.9,691,Shop 293,Phase 10,Mohali,Punjab,30.613356,76.795569,9840524059,Yes,Low
+783,Urban Dental Clinic,Dental Clinic,4.7,440,Shop 72,Landran,Mohali,Punjab,30.729445,76.780301,9436247304,No,High
+784,City Mart,Grocery Store,4.1,933,Shop 32,Zirakpur,Mohali,Punjab,30.718446,76.717428,9573476725,Yes,Low
+785,Singh Medical Store,Medical Store,4.9,281,Shop 175,Kharar,Mohali,Punjab,30.631931,76.703201,9891281912,No,High
+786,Modern Dental Clinic,Dental Clinic,3.6,422,Shop 82,Sector 71,Mohali,Punjab,30.687518,76.697522,9934130557,Yes,Low
+787,Modern Medical Store,Medical Store,3.2,368,Shop 175,Zirakpur,Mohali,Punjab,30.706467,76.766534,9308678905,Yes,Low
+788,Elite Dental Clinic,Dental Clinic,4.4,196,Shop 78,Phase 7,Mohali,Punjab,30.657909,76.756963,9164638686,No,Medium
+789,Royal Fitness,Gym,3.6,15,Shop 221,Landran,Mohali,Punjab,30.746417,76.687259,9766499987,Yes,Low
+790,Urban Medical Store,Medical Store,4.8,199,Shop 288,Kharar,Mohali,Punjab,30.678293,76.726021,9357885588,Yes,Low
+791,Elite Salon,Salon,4.7,1115,Shop 235,Kharar,Mohali,Punjab,30.680619,76.669148,9169637230,No,High
+792,City Academy,Coaching Institute,4.3,1079,Shop 155,Sector 71,Mohali,Punjab,30.688661,76.69329,9659966829,Yes,Low
+793,Modern Fashion,Clothing Store,3.2,1427,Shop 275,Phase 10,Mohali,Punjab,30.63547,76.73847,9039712079,No,Low
+794,Green Bakery,Bakery,3.2,265,Shop 19,Kharar,Mohali,Punjab,30.698489,76.792108,9816023169,No,Low
+795,Prime PG,PG/Hostel,4.2,299,Shop 131,Airport Road,Mohali,Punjab,30.706468,76.700976,9653088328,Yes,Low
+796,Modern Fitness,Gym,3.5,1028,Shop 231,Zirakpur,Mohali,Punjab,30.689927,76.741177,9450693628,No,Low
+797,Punjab Electronics,Electronics Shop,3.8,351,Shop 284,Zirakpur,Mohali,Punjab,30.681494,76.666657,9098723751,No,Low
+798,Green Dental Clinic,Dental Clinic,4.8,758,Shop 24,Phase 7,Mohali,Punjab,30.718444,76.675001,9660431710,No,High
+799,Singh Dhaba,Restaurant,4.8,1210,Shop 60,Airport Road,Mohali,Punjab,30.698268,76.663377,9921490392,No,High
+800,Royal Academy,Coaching Institute,4.4,640,Shop 108,Airport Road,Mohali,Punjab,30.646203,76.640071,9726947613,Yes,Low
+801,Royal Academy,Coaching Institute,4.9,191,Shop 45,Sector 70,Mohali,Punjab,30.759268,76.67627,9490410613,Yes,Low
+802,City Fitness,Gym,4.0,846,Shop 33,Landran,Mohali,Punjab,30.719943,76.660077,9169250112,Yes,Low
+803,Royal PG,PG/Hostel,3.4,377,Shop 145,Phase 10,Mohali,Punjab,30.709264,76.780009,9323526367,No,Low
+804,Prime Academy,Coaching Institute,4.3,1396,Shop 35,Landran,Mohali,Punjab,30.725782,76.783307,9521557917,No,Medium
+805,City Electronics,Electronics Shop,3.7,1356,Shop 231,Airport Road,Mohali,Punjab,30.64529,76.775295,9682783352,Yes,Low
+806,Royal PG,PG/Hostel,4.4,538,Shop 239,Airport Road,Mohali,Punjab,30.739847,76.694227,9549540620,No,Medium
+807,Prime Fitness,Gym,4.9,620,Shop 29,Phase 7,Mohali,Punjab,30.636716,76.758064,9751107861,No,High
+808,Golden Salon,Salon,4.1,1374,Shop 266,Phase 7,Mohali,Punjab,30.750898,76.733567,9396441791,Yes,Low
+809,Elite PG,PG/Hostel,4.4,526,Shop 148,Landran,Mohali,Punjab,30.628908,76.750397,9114837714,Yes,Low
+810,Royal Dental Clinic,Dental Clinic,3.5,155,Shop 154,Airport Road,Mohali,Punjab,30.732249,76.739562,9655850003,Yes,Low
+811,Elite Academy,Coaching Institute,4.1,739,Shop 16,Phase 10,Mohali,Punjab,30.610541,76.700592,9146700926,No,Medium
+812,Urban Medical Store,Medical Store,4.8,364,Shop 107,Airport Road,Mohali,Punjab,30.697523,76.657317,9951519837,Yes,Low
+813,Elite PG,PG/Hostel,3.7,83,Shop 111,Phase 7,Mohali,Punjab,30.689587,76.7818,9685464182,No,Low
+814,Punjab Medical Store,Medical Store,4.2,1052,Shop 35,Phase 7,Mohali,Punjab,30.603224,76.655815,9092247287,Yes,Low
+815,Green Fashion,Clothing Store,3.2,677,Shop 299,Landran,Mohali,Punjab,30.756401,76.785979,9951479709,No,Low
+816,Elite Salon,Salon,3.5,478,Shop 68,Sector 70,Mohali,Punjab,30.682793,76.649938,9004130609,Yes,Low
+817,Golden Medical Store,Medical Store,4.0,896,Shop 175,Zirakpur,Mohali,Punjab,30.744931,76.750902,9672021329,Yes,Low
+818,Punjab Salon,Salon,3.6,576,Shop 63,Phase 7,Mohali,Punjab,30.712889,76.669444,9323000585,No,Low
+819,Royal Dental Clinic,Dental Clinic,4.8,62,Shop 132,Sector 70,Mohali,Punjab,30.634172,76.770676,9670086046,No,High
+820,Golden Fashion,Clothing Store,4.7,532,Shop 168,Phase 10,Mohali,Punjab,30.738972,76.791318,9675722866,No,High
+821,Royal Mart,Grocery Store,4.5,903,Shop 98,Landran,Mohali,Punjab,30.604562,76.711971,9749295231,No,High
+822,Royal Fashion,Clothing Store,4.3,1015,Shop 76,Landran,Mohali,Punjab,30.713042,76.778722,9407491999,Yes,Low
+823,Prime Hotel,Hotel,3.3,841,Shop 212,Kharar,Mohali,Punjab,30.676974,76.796202,9060294734,Yes,Low
+824,Royal Mart,Grocery Store,3.8,163,Shop 147,Sector 70,Mohali,Punjab,30.600842,76.705462,9270425123,No,Low
+825,Prime Electronics,Electronics Shop,4.3,80,Shop 125,Phase 10,Mohali,Punjab,30.699415,76.709038,9316939606,Yes,Low
+826,Punjab Cafe,Cafe,3.8,1259,Shop 211,Landran,Mohali,Punjab,30.650141,76.694062,9699356876,Yes,Low
+827,Modern Salon,Salon,3.9,188,Shop 103,Zirakpur,Mohali,Punjab,30.725857,76.681808,9663011320,No,Low
+828,Elite Cafe,Cafe,3.2,124,Shop 282,Landran,Mohali,Punjab,30.717535,76.797687,9591389323,No,Low
+829,Golden Medical Store,Medical Store,3.4,1003,Shop 202,Sector 71,Mohali,Punjab,30.623017,76.713418,9375430279,No,Low
+830,Prime Fashion,Clothing Store,4.8,930,Shop 19,Sector 70,Mohali,Punjab,30.605268,76.68816,9619630569,No,High
+831,Golden Cafe,Cafe,4.8,519,Shop 29,Landran,Mohali,Punjab,30.719558,76.784927,9298865971,Yes,Low
+832,Green Electronics,Electronics Shop,3.8,513,Shop 77,Kharar,Mohali,Punjab,30.756865,76.709264,9680701973,No,Low
+833,Royal Cafe,Cafe,4.6,1111,Shop 24,Sector 70,Mohali,Punjab,30.684879,76.688059,9446096181,Yes,Low
+834,Elite Dhaba,Restaurant,5.0,1178,Shop 35,Sector 71,Mohali,Punjab,30.736126,76.674696,9452516482,No,High
+835,Modern Dhaba,Restaurant,4.7,1197,Shop 273,Airport Road,Mohali,Punjab,30.636542,76.700551,9641567980,Yes,Low
+836,Punjab Fitness,Gym,3.3,242,Shop 290,Landran,Mohali,Punjab,30.722933,76.699583,9733013213,No,Low
+837,Punjab Academy,Coaching Institute,3.8,1082,Shop 116,Zirakpur,Mohali,Punjab,30.662591,76.762463,9350646742,Yes,Low
+838,Golden Salon,Salon,4.6,76,Shop 250,Landran,Mohali,Punjab,30.628222,76.659211,9765381798,No,High
+839,Green Medical Store,Medical Store,4.9,1443,Shop 183,Phase 10,Mohali,Punjab,30.749482,76.769728,9685875600,No,High
+840,City Dhaba,Restaurant,4.7,133,Shop 261,Zirakpur,Mohali,Punjab,30.636332,76.790867,9645951175,Yes,Low
+841,Prime Dental Clinic,Dental Clinic,3.8,71,Shop 245,Kharar,Mohali,Punjab,30.605326,76.697511,9256683592,Yes,Low
+842,Modern Fitness,Gym,3.4,715,Shop 74,Landran,Mohali,Punjab,30.635116,76.736481,9548289443,Yes,Low
+843,Elite Fitness,Gym,3.6,1342,Shop 201,Airport Road,Mohali,Punjab,30.616957,76.73883,9287921357,No,Low
+844,Punjab Academy,Coaching Institute,3.3,683,Shop 88,Phase 10,Mohali,Punjab,30.684298,76.722723,9678500427,No,Low
+845,City PG,PG/Hostel,4.2,299,Shop 126,Sector 71,Mohali,Punjab,30.725837,76.727771,9129849523,No,Medium
+846,Green Hotel,Hotel,4.5,574,Shop 123,Sector 70,Mohali,Punjab,30.703951,76.717357,9359583307,Yes,Low
+847,Modern Cafe,Cafe,3.8,626,Shop 218,Sector 71,Mohali,Punjab,30.62683,76.672637,9808572452,No,Low
+848,Punjab Hotel,Hotel,4.0,1041,Shop 73,Landran,Mohali,Punjab,30.654054,76.742137,9797700846,Yes,Low
+849,Prime Dhaba,Restaurant,4.7,41,Shop 87,Landran,Mohali,Punjab,30.71044,76.654732,9845699745,Yes,Low
+850,Green Mart,Grocery Store,3.5,712,Shop 70,Zirakpur,Mohali,Punjab,30.693891,76.707556,9627282677,No,Low
+851,Urban Dental Clinic,Dental Clinic,4.2,826,Shop 248,Sector 71,Mohali,Punjab,30.71668,76.649686,9828160215,Yes,Low
+852,City Fashion,Clothing Store,4.8,225,Shop 282,Sector 70,Mohali,Punjab,30.724829,76.642975,9334650385,Yes,Low
+853,Prime Cafe,Cafe,4.7,524,Shop 39,Phase 7,Mohali,Punjab,30.732569,76.669291,9136740602,Yes,Low
+854,Golden Cafe,Cafe,3.8,401,Shop 72,Airport Road,Mohali,Punjab,30.705118,76.736013,9691869235,No,Low
+855,Royal Salon,Salon,4.2,913,Shop 176,Zirakpur,Mohali,Punjab,30.610309,76.661698,9449120706,No,Medium
+856,Royal Cafe,Cafe,4.0,528,Shop 278,Sector 70,Mohali,Punjab,30.603219,76.774582,9004315624,No,Medium
+857,Golden Salon,Salon,3.7,1450,Shop 36,Phase 7,Mohali,Punjab,30.688176,76.695214,9344048270,No,Low
+858,Prime Electronics,Electronics Shop,4.8,1108,Shop 247,Sector 71,Mohali,Punjab,30.65454,76.72793,9317140480,Yes,Low
+859,Royal Dhaba,Restaurant,4.1,587,Shop 226,Zirakpur,Mohali,Punjab,30.703419,76.752748,9418771991,Yes,Low
+860,Golden Hotel,Hotel,3.7,16,Shop 173,Sector 70,Mohali,Punjab,30.680786,76.758766,9802084615,No,Low
+861,City Dhaba,Restaurant,4.8,433,Shop 235,Phase 10,Mohali,Punjab,30.707769,76.790809,9384916386,No,High
+862,Urban Dental Clinic,Dental Clinic,3.5,794,Shop 189,Sector 70,Mohali,Punjab,30.735516,76.679675,9595860183,No,Low
+863,Singh Fitness,Gym,4.1,1217,Shop 18,Kharar,Mohali,Punjab,30.629867,76.790155,9910186766,Yes,Low
+864,Elite Fashion,Clothing Store,4.2,537,Shop 6,Phase 7,Mohali,Punjab,30.616262,76.773171,9915794554,No,Medium
+865,Elite Electronics,Electronics Shop,4.7,1271,Shop 291,Zirakpur,Mohali,Punjab,30.747285,76.758887,9458091215,Yes,Low
+866,Singh Salon,Salon,4.4,128,Shop 131,Landran,Mohali,Punjab,30.671715,76.735363,9734596230,No,Medium
+867,Royal Fitness,Gym,4.4,1043,Shop 140,Kharar,Mohali,Punjab,30.710587,76.754937,9002757128,No,Medium
+868,Singh PG,PG/Hostel,3.3,477,Shop 58,Airport Road,Mohali,Punjab,30.751758,76.678452,9194075662,No,Low
+869,Golden Hotel,Hotel,3.5,1026,Shop 20,Landran,Mohali,Punjab,30.713266,76.773423,9232565187,Yes,Low
+870,Royal Fashion,Clothing Store,3.9,911,Shop 260,Airport Road,Mohali,Punjab,30.634873,76.76675,9881455755,No,Low
+871,Prime Electronics,Electronics Shop,3.9,748,Shop 282,Airport Road,Mohali,Punjab,30.615421,76.656739,9293512425,Yes,Low
+872,Singh Cafe,Cafe,4.7,1180,Shop 98,Airport Road,Mohali,Punjab,30.606578,76.72931,9946217804,No,High
+873,Golden Dhaba,Restaurant,3.6,15,Shop 4,Sector 71,Mohali,Punjab,30.63525,76.736642,9700405269,No,Low
+874,Modern Hotel,Hotel,3.9,633,Shop 208,Kharar,Mohali,Punjab,30.613264,76.733416,9102976876,Yes,Low
+875,Green Medical Store,Medical Store,3.4,260,Shop 260,Airport Road,Mohali,Punjab,30.679098,76.758238,9459039294,Yes,Low
+876,Green Dhaba,Restaurant,3.5,967,Shop 47,Airport Road,Mohali,Punjab,30.749137,76.676271,9750769124,Yes,Low
+877,Urban Salon,Salon,4.0,64,Shop 97,Phase 7,Mohali,Punjab,30.672079,76.685151,9105758006,No,Medium
+878,Elite Fitness,Gym,3.7,510,Shop 169,Airport Road,Mohali,Punjab,30.61556,76.726431,9044456218,No,Low
+879,Elite Dhaba,Restaurant,4.7,707,Shop 164,Phase 10,Mohali,Punjab,30.620033,76.65464,9895546229,No,High
+880,Royal Fashion,Clothing Store,4.9,272,Shop 293,Phase 7,Mohali,Punjab,30.751056,76.755689,9020356668,No,High
+881,Punjab Bakery,Bakery,4.8,1089,Shop 159,Phase 10,Mohali,Punjab,30.725087,76.649459,9705715120,Yes,Low
+882,Green Electronics,Electronics Shop,4.7,1266,Shop 226,Kharar,Mohali,Punjab,30.736732,76.756537,9137768034,Yes,Low
+883,City Academy,Coaching Institute,4.0,784,Shop 138,Landran,Mohali,Punjab,30.661852,76.779941,9142912855,No,Medium
+884,Punjab Fashion,Clothing Store,4.3,1470,Shop 46,Sector 70,Mohali,Punjab,30.751201,76.687112,9855647350,Yes,Low
+885,Modern Bakery,Bakery,4.2,1036,Shop 50,Zirakpur,Mohali,Punjab,30.697322,76.772549,9471013339,Yes,Low
+886,Royal Dental Clinic,Dental Clinic,4.3,400,Shop 217,Airport Road,Mohali,Punjab,30.734282,76.647047,9023649033,No,Medium
+887,City Medical Store,Medical Store,4.2,109,Shop 270,Phase 7,Mohali,Punjab,30.694131,76.648146,9351421756,Yes,Low
+888,Prime Medical Store,Medical Store,4.4,313,Shop 182,Airport Road,Mohali,Punjab,30.73981,76.788847,9522827031,Yes,Low
+889,Modern Mart,Grocery Store,3.5,463,Shop 142,Phase 7,Mohali,Punjab,30.609489,76.760513,9228235993,No,Low
+890,Punjab Cafe,Cafe,4.5,350,Shop 71,Kharar,Mohali,Punjab,30.665559,76.692535,9812405568,No,High
+891,Royal Electronics,Electronics Shop,3.4,297,Shop 76,Sector 71,Mohali,Punjab,30.751257,76.682519,9733493980,No,Low
+892,Prime Dental Clinic,Dental Clinic,4.1,219,Shop 232,Sector 71,Mohali,Punjab,30.723267,76.727977,9596189449,Yes,Low
+893,Golden Hotel,Hotel,3.5,662,Shop 168,Kharar,Mohali,Punjab,30.699319,76.772381,9812254184,No,Low
+894,Royal Dhaba,Restaurant,4.7,1403,Shop 242,Phase 7,Mohali,Punjab,30.61805,76.681902,9934695239,No,High
+895,Royal Dhaba,Restaurant,3.7,1302,Shop 44,Airport Road,Mohali,Punjab,30.735085,76.653297,9922257187,Yes,Low
+896,Green Salon,Salon,4.9,474,Shop 104,Sector 71,Mohali,Punjab,30.664355,76.733556,9445112234,No,High
+897,Prime Medical Store,Medical Store,3.5,115,Shop 17,Airport Road,Mohali,Punjab,30.695684,76.759939,9793239293,Yes,Low
+898,Punjab Fashion,Clothing Store,4.4,1488,Shop 81,Airport Road,Mohali,Punjab,30.601206,76.66621,9175950095,No,Medium
+899,Punjab Cafe,Cafe,3.7,996,Shop 225,Airport Road,Mohali,Punjab,30.726965,76.732037,9886731168,No,Low
+900,City Electronics,Electronics Shop,4.2,597,Shop 283,Airport Road,Mohali,Punjab,30.601494,76.752145,9409378837,No,Medium
+901,Elite Electronics,Electronics Shop,4.1,760,Shop 126,Kharar,Mohali,Punjab,30.634669,76.72914,9062135243,No,Medium
+902,Prime Bakery,Bakery,4.9,1417,Shop 154,Zirakpur,Mohali,Punjab,30.64148,76.737745,9841396659,No,High
+903,Elite Salon,Salon,4.3,463,Shop 1,Kharar,Mohali,Punjab,30.616811,76.711745,9681970552,No,Medium
+904,Elite Salon,Salon,4.8,331,Shop 10,Zirakpur,Mohali,Punjab,30.661163,76.798578,9084398499,Yes,Low
+905,Prime Cafe,Cafe,3.4,1084,Shop 120,Airport Road,Mohali,Punjab,30.652836,76.706525,9198383864,No,Low
+906,Modern Academy,Coaching Institute,3.3,681,Shop 71,Landran,Mohali,Punjab,30.663965,76.740549,9706752027,Yes,Low
+907,Singh Dhaba,Restaurant,3.9,549,Shop 56,Landran,Mohali,Punjab,30.702241,76.722762,9460965577,No,Low
+908,Urban Fitness,Gym,3.4,1104,Shop 130,Phase 7,Mohali,Punjab,30.651926,76.702193,9148025899,Yes,Low
+909,Singh Mart,Grocery Store,3.6,169,Shop 15,Sector 71,Mohali,Punjab,30.753487,76.765454,9144819480,No,Low
+910,Punjab Electronics,Electronics Shop,4.1,607,Shop 61,Zirakpur,Mohali,Punjab,30.618913,76.773588,9075980095,Yes,Low
+911,Prime Bakery,Bakery,4.8,633,Shop 164,Kharar,Mohali,Punjab,30.711174,76.67564,9721732328,No,High
+912,Golden Dhaba,Restaurant,4.1,1021,Shop 282,Zirakpur,Mohali,Punjab,30.662867,76.774127,9487870064,Yes,Low
+913,Modern Dhaba,Restaurant,3.3,1100,Shop 173,Airport Road,Mohali,Punjab,30.671268,76.723489,9190658380,No,Low
+914,Green Cafe,Cafe,3.8,419,Shop 251,Airport Road,Mohali,Punjab,30.687577,76.722968,9985793136,Yes,Low
+915,Urban Fashion,Clothing Store,3.3,1234,Shop 162,Sector 71,Mohali,Punjab,30.613145,76.656713,9129594514,Yes,Low
+916,Golden Fitness,Gym,3.7,744,Shop 80,Phase 10,Mohali,Punjab,30.75404,76.673597,9014526138,No,Low
+917,Royal Dhaba,Restaurant,4.9,530,Shop 257,Kharar,Mohali,Punjab,30.744276,76.704962,9341415785,No,High
+918,Elite Dhaba,Restaurant,3.3,1165,Shop 39,Phase 7,Mohali,Punjab,30.696329,76.688104,9214276982,No,Low
+919,City Medical Store,Medical Store,3.4,568,Shop 66,Phase 7,Mohali,Punjab,30.730554,76.737805,9966147748,No,Low
+920,City PG,PG/Hostel,3.6,1395,Shop 24,Airport Road,Mohali,Punjab,30.663308,76.734761,9089399254,Yes,Low
+921,Singh Cafe,Cafe,4.1,488,Shop 251,Sector 70,Mohali,Punjab,30.728845,76.715931,9999081200,Yes,Low
+922,Elite Bakery,Bakery,4.1,1043,Shop 178,Phase 7,Mohali,Punjab,30.69778,76.644018,9727884891,Yes,Low
+923,Green PG,PG/Hostel,3.9,203,Shop 17,Phase 10,Mohali,Punjab,30.656289,76.778125,9998683074,Yes,Low
+924,Elite Cafe,Cafe,5.0,524,Shop 75,Phase 10,Mohali,Punjab,30.62583,76.731075,9086677272,No,High
+925,City Dental Clinic,Dental Clinic,4.9,344,Shop 254,Airport Road,Mohali,Punjab,30.721849,76.775777,9261028340,Yes,Low
+926,Golden Fitness,Gym,3.7,545,Shop 94,Sector 71,Mohali,Punjab,30.735589,76.73567,9423647672,Yes,Low
+927,Golden Mart,Grocery Store,4.5,1253,Shop 68,Sector 71,Mohali,Punjab,30.746962,76.703808,9694499840,No,High
+928,Elite Hotel,Hotel,3.3,603,Shop 111,Landran,Mohali,Punjab,30.759364,76.744243,9684282102,No,Low
+929,Singh Cafe,Cafe,4.6,1037,Shop 172,Phase 10,Mohali,Punjab,30.684955,76.776013,9917885174,Yes,Low
+930,City Cafe,Cafe,5.0,1467,Shop 287,Sector 70,Mohali,Punjab,30.712365,76.705938,9177379689,No,High
+931,Golden Cafe,Cafe,4.4,1423,Shop 132,Airport Road,Mohali,Punjab,30.606913,76.710062,9242954076,Yes,Low
+932,Singh Hotel,Hotel,4.6,1149,Shop 39,Sector 71,Mohali,Punjab,30.624201,76.687294,9882482142,No,High
+933,Elite Hotel,Hotel,4.2,967,Shop 284,Zirakpur,Mohali,Punjab,30.673039,76.74631,9997100969,No,Medium
+934,Prime Cafe,Cafe,4.6,782,Shop 253,Landran,Mohali,Punjab,30.672519,76.756313,9940657259,No,High
+935,City Fitness,Gym,4.5,1096,Shop 121,Zirakpur,Mohali,Punjab,30.632258,76.713995,9440872121,No,High
+936,Singh Mart,Grocery Store,4.7,988,Shop 265,Sector 71,Mohali,Punjab,30.72912,76.732543,9454564890,Yes,Low
+937,Punjab Dental Clinic,Dental Clinic,4.3,1007,Shop 59,Phase 10,Mohali,Punjab,30.690501,76.712644,9011597739,No,Medium
+938,City Academy,Coaching Institute,4.3,532,Shop 296,Phase 10,Mohali,Punjab,30.673398,76.781448,9794876692,Yes,Low
+939,Prime Cafe,Cafe,3.2,1066,Shop 257,Sector 71,Mohali,Punjab,30.731237,76.688552,9912439530,No,Low
+940,Golden Medical Store,Medical Store,4.5,388,Shop 158,Airport Road,Mohali,Punjab,30.734156,76.694821,9644810970,No,High
+941,Urban Cafe,Cafe,4.2,421,Shop 294,Phase 7,Mohali,Punjab,30.644231,76.671762,9102655959,Yes,Low
+942,Modern Medical Store,Medical Store,3.2,850,Shop 163,Airport Road,Mohali,Punjab,30.661827,76.714969,9213397864,No,Low
+943,Prime Bakery,Bakery,4.0,387,Shop 277,Phase 7,Mohali,Punjab,30.607819,76.654845,9965950551,No,Medium
+944,Golden Mart,Grocery Store,3.4,1156,Shop 95,Phase 7,Mohali,Punjab,30.648705,76.718555,9157385140,No,Low
+945,Modern Fashion,Clothing Store,4.7,1179,Shop 206,Airport Road,Mohali,Punjab,30.740131,76.798608,9951681389,Yes,Low
+946,Green Dhaba,Restaurant,4.7,727,Shop 228,Zirakpur,Mohali,Punjab,30.656053,76.654693,9916359244,Yes,Low
+947,Royal Salon,Salon,4.0,1215,Shop 31,Sector 70,Mohali,Punjab,30.621738,76.647866,9009676853,Yes,Low
+948,Singh Dhaba,Restaurant,3.8,1289,Shop 62,Phase 7,Mohali,Punjab,30.722539,76.733554,9275535007,Yes,Low
+949,Golden Mart,Grocery Store,4.8,331,Shop 179,Phase 7,Mohali,Punjab,30.751442,76.681341,9132356134,Yes,Low
+950,Singh Bakery,Bakery,4.8,5,Shop 244,Sector 70,Mohali,Punjab,30.741196,76.775344,9899622041,Yes,Low
+951,Prime Mart,Grocery Store,4.5,189,Shop 294,Zirakpur,Mohali,Punjab,30.669789,76.769456,9276785574,Yes,Low
+952,Golden Mart,Grocery Store,4.8,430,Shop 128,Phase 10,Mohali,Punjab,30.682651,76.750918,9987054058,No,High
+953,City Mart,Grocery Store,3.4,43,Shop 89,Phase 10,Mohali,Punjab,30.686404,76.789853,9383897633,No,Low
+954,City Bakery,Bakery,3.7,1398,Shop 287,Kharar,Mohali,Punjab,30.745498,76.796239,9658753646,No,Low
+955,Elite Medical Store,Medical Store,4.2,498,Shop 66,Sector 70,Mohali,Punjab,30.635685,76.646528,9368033667,No,Medium
+956,Golden Academy,Coaching Institute,3.6,1473,Shop 170,Phase 10,Mohali,Punjab,30.713701,76.784987,9518377490,No,Low
+957,City Salon,Salon,4.3,1194,Shop 220,Sector 71,Mohali,Punjab,30.631494,76.757053,9035204963,No,Medium
+958,Prime Fashion,Clothing Store,4.4,198,Shop 94,Kharar,Mohali,Punjab,30.686929,76.755453,9996056512,No,Medium
+959,Golden PG,PG/Hostel,4.8,125,Shop 224,Sector 70,Mohali,Punjab,30.723148,76.74969,9373092182,No,High
+960,Punjab Dhaba,Restaurant,4.6,925,Shop 261,Sector 71,Mohali,Punjab,30.61886,76.772853,9894257904,Yes,Low
+961,Prime Mart,Grocery Store,4.8,750,Shop 152,Kharar,Mohali,Punjab,30.733968,76.700434,9782999339,No,High
+962,Green Dental Clinic,Dental Clinic,3.4,1224,Shop 85,Sector 70,Mohali,Punjab,30.687089,76.678632,9786835418,No,Low
+963,Singh Mart,Grocery Store,3.6,341,Shop 288,Landran,Mohali,Punjab,30.672487,76.797089,9403453322,Yes,Low
+964,Modern Medical Store,Medical Store,3.4,526,Shop 56,Sector 70,Mohali,Punjab,30.700155,76.778608,9725741547,Yes,Low
+965,Prime Salon,Salon,4.7,1474,Shop 84,Sector 71,Mohali,Punjab,30.746573,76.681032,9242072844,Yes,Low
+966,Urban Fitness,Gym,4.7,612,Shop 49,Zirakpur,Mohali,Punjab,30.756948,76.658095,9664506927,Yes,Low
+967,Modern Dhaba,Restaurant,3.8,53,Shop 242,Phase 10,Mohali,Punjab,30.698719,76.759472,9528877497,No,Low
+968,Royal PG,PG/Hostel,4.0,274,Shop 279,Landran,Mohali,Punjab,30.682246,76.748129,9676843379,Yes,Low
+969,City Academy,Coaching Institute,3.9,750,Shop 11,Landran,Mohali,Punjab,30.669984,76.662173,9559717351,No,Low
+970,Punjab Academy,Coaching Institute,3.4,1219,Shop 128,Airport Road,Mohali,Punjab,30.660599,76.64192,9360101814,Yes,Low
+971,Prime Bakery,Bakery,4.5,279,Shop 36,Phase 10,Mohali,Punjab,30.731176,76.718736,9748048287,Yes,Low
+972,Modern Salon,Salon,3.6,61,Shop 139,Landran,Mohali,Punjab,30.633732,76.714158,9138436756,No,Low
+973,Modern Bakery,Bakery,4.4,310,Shop 228,Landran,Mohali,Punjab,30.684653,76.684864,9021315341,No,Medium
+974,Green Dhaba,Restaurant,4.3,1183,Shop 209,Airport Road,Mohali,Punjab,30.744219,76.679829,9427635549,No,Medium
+975,Prime Bakery,Bakery,4.0,1386,Shop 43,Phase 10,Mohali,Punjab,30.679266,76.640169,9937981121,No,Medium
+976,Golden Bakery,Bakery,3.4,1047,Shop 152,Landran,Mohali,Punjab,30.694893,76.693074,9953379231,No,Low
+977,Golden Dental Clinic,Dental Clinic,4.5,733,Shop 156,Sector 70,Mohali,Punjab,30.749048,76.755659,9105325636,Yes,Low
+978,Green Mart,Grocery Store,4.0,69,Shop 275,Landran,Mohali,Punjab,30.672511,76.748179,9718199632,Yes,Low
+979,Royal Fashion,Clothing Store,4.9,905,Shop 162,Landran,Mohali,Punjab,30.621735,76.661394,9431523296,No,High
+980,Elite Hotel,Hotel,3.3,551,Shop 105,Kharar,Mohali,Punjab,30.688444,76.779191,9897659654,No,Low
+981,Prime Bakery,Bakery,4.3,820,Shop 60,Zirakpur,Mohali,Punjab,30.722374,76.640862,9396328551,Yes,Low
+982,Royal Dhaba,Restaurant,3.7,25,Shop 98,Zirakpur,Mohali,Punjab,30.670265,76.747807,9302605271,No,Low
+983,City Dental Clinic,Dental Clinic,3.4,1096,Shop 269,Phase 7,Mohali,Punjab,30.758236,76.715307,9690489612,No,Low
+984,Royal Fitness,Gym,3.5,1012,Shop 143,Zirakpur,Mohali,Punjab,30.649253,76.670166,9900772442,Yes,Low
+985,Urban Mart,Grocery Store,4.6,970,Shop 28,Phase 10,Mohali,Punjab,30.713547,76.716161,9697633994,Yes,Low
+986,Green Medical Store,Medical Store,4.6,286,Shop 214,Zirakpur,Mohali,Punjab,30.624892,76.719328,9947164962,No,High
+987,Elite Dental Clinic,Dental Clinic,3.7,374,Shop 266,Sector 70,Mohali,Punjab,30.679118,76.756646,9021819608,Yes,Low
+988,Singh Dental Clinic,Dental Clinic,4.0,1410,Shop 198,Sector 71,Mohali,Punjab,30.610565,76.702448,9920703626,Yes,Low
+989,City Bakery,Bakery,4.5,333,Shop 263,Sector 70,Mohali,Punjab,30.657169,76.645414,9612677898,No,High
+990,Green Fitness,Gym,3.5,1447,Shop 151,Phase 7,Mohali,Punjab,30.755565,76.798643,9155719216,No,Low
+991,Punjab Fitness,Gym,4.2,276,Shop 223,Landran,Mohali,Punjab,30.718708,76.746626,9126455353,No,Medium
+992,Royal Bakery,Bakery,3.7,158,Shop 31,Airport Road,Mohali,Punjab,30.709805,76.767155,9112464477,No,Low
+993,Green Cafe,Cafe,4.1,639,Shop 223,Airport Road,Mohali,Punjab,30.700152,76.705589,9585525686,No,Medium
+994,Punjab Fashion,Clothing Store,4.7,844,Shop 268,Kharar,Mohali,Punjab,30.737149,76.790293,9017599701,No,High
+995,Elite Fitness,Gym,4.5,763,Shop 122,Airport Road,Mohali,Punjab,30.697277,76.751407,9430645085,No,High
+996,Modern Dental Clinic,Dental Clinic,4.9,1466,Shop 109,Kharar,Mohali,Punjab,30.71329,76.794594,9221055389,No,High
+997,Golden Hotel,Hotel,4.5,676,Shop 34,Landran,Mohali,Punjab,30.665803,76.717073,9345075195,Yes,Low
+998,Elite Medical Store,Medical Store,4.1,678,Shop 287,Airport Road,Mohali,Punjab,30.715653,76.674583,9655251366,Yes,Low
+999,Modern Salon,Salon,4.8,1195,Shop 180,Sector 70,Mohali,Punjab,30.738006,76.655286,9573665447,No,High
+1000,Golden Salon,Salon,4.3,1001,Shop 118,Phase 7,Mohali,Punjab,30.709017,76.70632,9147910477,Yes,Low

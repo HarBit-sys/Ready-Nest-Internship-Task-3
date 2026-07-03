@@ -1,0 +1,11 @@
+Business_ID,Business_Name,Category,Rating,Reviews,Address,Area,City,State,Latitude,Longitude,Phone,Website,Opportunity_Score,Rating_Group,Review_Group
+930,City Cafe,Cafe,5.0,1467,Shop 287,Sector 70,Mohali,Punjab,30.712365,76.705938,9177379689,No,High,Excellent,Very High
+532,Urban Dhaba,Restaurant,5.0,1306,Shop 146,Kharar,Mohali,Punjab,30.663778,76.690232,9988967958,Yes,Low,Excellent,Very High
+166,City Electronics,Electronics Shop,5.0,1220,Shop 260,Airport Road,Mohali,Punjab,30.604826,76.646464,9842524513,Yes,Low,Excellent,Very High
+734,Punjab Dental Clinic,Dental Clinic,5.0,1210,Shop 64,Sector 70,Mohali,Punjab,30.726854,76.753471,9195446514,No,High,Excellent,Very High
+760,Modern Academy,Coaching Institute,5.0,1202,Shop 180,Phase 10,Mohali,Punjab,30.667163,76.790711,9046274087,No,High,Excellent,Very High
+834,Elite Dhaba,Restaurant,5.0,1178,Shop 35,Sector 71,Mohali,Punjab,30.736126,76.674696,9452516482,No,High,Excellent,Very High
+60,Prime Salon,Salon,5.0,1068,Shop 56,Sector 70,Mohali,Punjab,30.603076,76.658629,9959688468,Yes,Low,Excellent,Very High
+191,City Electronics,Electronics Shop,5.0,973,Shop 240,Sector 70,Mohali,Punjab,30.670059,76.652935,9141821185,No,High,Excellent,Very High
+254,City Mart,Grocery Store,5.0,970,Shop 119,Sector 71,Mohali,Punjab,30.618853,76.640305,9187622137,No,High,Excellent,Very High
+322,Punjab Bakery,Bakery,5.0,948,Shop 207,Phase 7,Mohali,Punjab,30.633994,76.771311,9109551884,Yes,Low,Excellent,Very High

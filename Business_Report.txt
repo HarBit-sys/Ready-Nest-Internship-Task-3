@@ -1,0 +1,55 @@
+============================================================
+GOOGLE MAPS BUSINESS ANALYSIS REPORT
+============================================================
+
+Total Businesses : 1000
+Total Categories : 13
+Total Areas : 8
+Average Rating : 4.1
+Average Reviews : 764.94
+Businesses With Website : 380
+Businesses Without Website : 620
+
+Top Category
+Category
+Salon               90
+Clothing Store      88
+Electronics Shop    85
+Gym                 84
+Dental Clinic       83
+Name: count, dtype: int64
+
+Top Areas
+Area
+Kharar          132
+Phase 10        132
+Zirakpur        128
+Landran         126
+Airport Road    126
+Name: count, dtype: int64
+
+Opportunity Score
+Opportunity_Score
+Low       639
+High      192
+Medium    169
+Name: count, dtype: int64
+
+Best Rated Categories
+Category
+Electronics Shop    4.180000
+Salon               4.180000
+Dental Clinic       4.159036
+Cafe                4.144304
+Restaurant          4.133333
+Name: Rating, dtype: float64
+
+Best Rated Areas
+Area
+Sector 70       4.169298
+Kharar          4.168939
+Phase 10        4.112879
+Airport Road    4.100000
+Zirakpur        4.082813
+Name: Rating, dtype: float64
+
