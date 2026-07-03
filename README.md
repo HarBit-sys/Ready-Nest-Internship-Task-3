@@ -126,6 +126,14 @@ Ready-Nest-Internship-Task-3
 | 🎯 Opportunity Score | ✅ |
 
 ---
+# 🌐 Live Interactive Dashboard
+
+> **Explore the interactive Tableau dashboard here:**
+
+[![View in Tableau Public](https://img.shields.io/badge/📊-View%20Dashboard%20on%20Tableau%20Public-blue?style=for-the-badge&logo=tableau)](https://public.tableau.com/app/profile/harshit.saxena4505/viz/Task3ReadyNest/Dashboard1?publish=yes)
+
+🔗 **Direct Link:**  
+https://public.tableau.com/app/profile/harshit.saxena4505/viz/Task3ReadyNest/Dashboard1?publish=yes
 
 # 📈 Visualizations
 
